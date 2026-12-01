@@ -4,6 +4,7 @@
 
 This section contains articles for `EASI`. They demonstrate estimation-based analyses for one-way, repeated-measures, factorial, and mixed designs, as well as correlations and regression.
 
+- [General Background](#general-background)
 - [OneWay (Between-Subjects) Analyses](#oneway-between-subjects-analyses)
 - [Repeated Measures (Within-Subjects) Analyses](#repeated-measures-within-subjects-analyses)
 - [Factorial (Between-Subjects) Analyses](#factorial-between-subjects-analyses)
@@ -11,6 +12,10 @@ This section contains articles for `EASI`. They demonstrate estimation-based ana
 - [Correlation and Regression Analyses](#correlation-and-regression-analyses)
 
 ------------------------------------------------------------------------
+
+### General Background
+
+- [Introduction](./Introduction.md): Provide a general framework and scope for the `EASI` project.
 
 ### OneWay (Between-Subjects) Analyses
 

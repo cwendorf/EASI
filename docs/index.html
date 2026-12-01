@@ -53,7 +53,7 @@
     <p>The requested documentation page could not be found.</p>
   </main>
   <footer id="footer">
-    <p><a data-package-link href="./"></a> can be installed from GitHub.<br>Maintained by <a data-maintainer-link href="./"></a>.</p>
+    <p><a data-package-link href="./"></a> in on GitHub.<br>Maintained by <a data-maintainer-link href="./"></a>.</p>
   </footer>
   <script>
     const md = document.querySelector('#md');
@@ -69,7 +69,7 @@
       const owner = location.hostname.slice(0, -'.github.io'.length);
       const repository = decodeURIComponent(pathParts[0]);
       const repositoryUrl = `https://github.com/${owner}/${repository}`;
-      document.title = repository;
+      document.title = `Wendorf | ${repository}`;
       packageLink.textContent = repository;
       packageLink.href = repositoryUrl;
       maintainerLink.textContent = owner;
