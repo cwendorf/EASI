@@ -87,5 +87,5 @@ Note that the above function calls imply that EASI uses a very general analysis 
 
 ### Resources
 
-- [Reference](./man/README.md): Function documentation, usage, arguments, and return values.
-- [Articles](./vignettes/README.md): Tutorials and examples for using EASI.
+- [Reference](./reference/README.md): Function documentation, usage, arguments, and return values.
+- [Articles](./articles/README.md): Tutorials and examples for using EASI.
