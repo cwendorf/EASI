@@ -30,7 +30,7 @@ As shown elsewhere, the standard EASI plot includes just the confidence interval
 (OneWayMoments) |> plotMeans()
 ```
 
-![One Way Summary Means C](figures/OneWay-Summary-MeansC-1.png)
+![Analyses of the Means](figures/OneWay-Summary-MeansC-1.png)
 
 To enhance the plot to match other implementations of estimation statistics, it can be have plausibility curves added, have colors modified, and have the values suppresed.
 
@@ -39,7 +39,7 @@ To enhance the plot to match other implementations of estimation statistics, it 
 (OneWayMoments) |> addPlausible(col = c("darkred", "darkblue", "darkgoldenrod"))
 ```
 
-![One Way Summary Means D](figures/OneWay-Summary-MeansD-1.png)
+![Analyses of the Means](figures/OneWay-Summary-MeansD-1.png)
 
 ### Analyses of a Comparison
 
@@ -49,7 +49,7 @@ Select levels for a comparison and get a simple plot of the confidence intervals
 (OneWayMoments) |> focus(Level1, Level2) |> plotComparison()
 ```
 
-![One Way Summary Comparison C](figures/OneWay-Summary-ComparisonC-1.png)
+![Analyses of a Comparison](figures/OneWay-Summary-ComparisonC-1.png)
 
 Get an enhanced plot that includes a plausibility curve just for the comparison.
 
@@ -58,7 +58,7 @@ Get an enhanced plot that includes a plausibility curve just for the comparison.
 (OneWayMoments) |> focus(Level1, Level2) |> addPlausible(col = c("white", "white", "darkgoldenrod"))
 ```
 
-![One Way Summary Comparison D](figures/OneWay-Summary-ComparisonD-1.png)
+![Analyses of a Comparison](figures/OneWay-Summary-ComparisonD-1.png)
 
 ### Analyses of a Mean Contrast
 
@@ -68,7 +68,7 @@ Create a contrast and get a plot of the mean subsets and the contrast (along wit
 (OneWayMoments) |> plotSubsets(contrast = c(-1, .5, .5), labels = c("Level1", "Others"))
 ```
 
-![One Way Summary Subsets C](figures/OneWay-Summary-SubsetsC-1.png)
+![Analyses of a Mean Contrast](figures/OneWay-Summary-SubsetsC-1.png)
 
 Create an enhanced plot of the mean subsets, adding a plausibility curve to the subsets and the contrast.
 
@@ -77,4 +77,4 @@ Create an enhanced plot of the mean subsets, adding a plausibility curve to the 
 (OneWayMoments) |> addPlausible(contrast = c(-1, .5, .5), type = c("right", "right", "right"), col = c("black", "black", "black"))
 ```
 
-![One Way Summary Subsets D](figures/OneWay-Summary-SubsetsD-1.png)
+![Analyses of a Mean Contrast](figures/OneWay-Summary-SubsetsD-1.png)

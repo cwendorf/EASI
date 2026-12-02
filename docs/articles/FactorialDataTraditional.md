@@ -40,7 +40,7 @@ Plot the means and their confidence intervals for the design as a whole.
 legend("topleft", inset = .01, box.lty = 0, pch = 16, legend = c("B1", "B2"), col = c("darkred", "darkblue"))
 ```
 
-![Factorial Data Omnibus](figures/Factorial-Data-Omnibus-1.png)
+![Summary Statistics](figures/Factorial-Data-Omnibus-1.png)
 
 ### Analyses of the Omnibus Effects
 

@@ -50,7 +50,7 @@ This code obtains the typical descriptive statistics for the data frame.
 
 Plotting data points is often a first step in exploring data.
 
-```{r, OneWay-Data-Dataplot}
+```{r, OneWay-Data-Dataplot, fig.alt="Building Layered Plots"}
 (Outcome ~ Factor) |> plotData(offset = 0, method = "swarm")
 ```
 
@@ -60,14 +60,14 @@ To make the plots more informative, it is often desirable to layer multiple elem
 
 The typical way to build a plot is to use separate calls for each plotting elements (e.g., data, boxplots) and using the "add" argument to put them on the same plot.
 
-```{r, OneWay-Data-AddplotA}
+```{r, OneWay-Data-AddplotA, fig.alt="Using Separate Calls"}
 (Outcome ~ Factor) |> plotData()
 (Outcome ~ Factor) |> plotBoxes(add = TRUE)
 ```
 
 This can be simplified by using an "add" version of the function call instead of using the longer "add" argument for the function call. Note that additional arguments can be used to alter the plots.
 
-```{r, OneWay-Data-AddplotB}
+```{r, OneWay-Data-AddplotB, fig.alt="Using Separate Calls"}
 (Outcome ~ Factor) |> plotData(main = "Data and Boxplots")
 (Outcome ~ Factor) |> addBoxes()
 ```
@@ -76,13 +76,13 @@ This can be simplified by using an "add" version of the function call instead of
 
 Rather than separate lines for function calls, all plotting elements have passthrough capabilities that allow the them to be placed on the same line. Note that additional arguments can still be used.
 
-```{r, OneWay-Data-PassthroughA}
+```{r, OneWay-Data-PassthroughA, fig.alt="Using Passthrough Capabilities"}
 (Outcome ~ Factor) |> plotData(main = "Data and Boxplots") |> addBoxes(values = FALSE)
 ```
 
 As a second example, plot the frequency distributions as histograms and add the summary statistics. The bars represent standard deviations, with dotted lines as the default but solid lines representing the sides with more skew.
 
-```{r, OneWay-Data-PassthroughB}
+```{r, OneWay-Data-PassthroughB, fig.alt="Using Passthrough Capabilities"}
 (Outcome ~ Factor) |> plotFrequencies(main = "Frequencies and Summary Statistics for the Data") |> addMoments()
 ```
 
@@ -94,14 +94,14 @@ Some forms of exploratory plots are very common (e.g., violin plots, bean plots,
 
 Build violin plots using multiple basic plot calls.
 
-```{r, OneWay-Data-ViolinsA}
+```{r, OneWay-Data-ViolinsA, fig.alt="Violin Plots"}
 (Outcome ~ Factor) |> plotDensity(offset = 0, type = "full", main = "Violin Plots")
 (Outcome ~ Factor) |> plotBoxes(add = TRUE, values = FALSE)
 ```
 
 Obtain violin plots using one call.
 
-```{r, OneWay-Data-ViolinsB}
+```{r, OneWay-Data-ViolinsB, fig.alt="Violin Plots"}
 (Outcome ~ Factor) |> plotViolins()
 ```
 
@@ -109,14 +109,14 @@ Obtain violin plots using one call.
 
 Build bean plots using multiple basic plot calls.
 
-```{r, OneWay-Data-BeansA}
+```{r, OneWay-Data-BeansA, fig.alt="Bean Plots"}
 (Outcome ~ Factor) |> plotDensity(type = "full", offset = 0, main = "Bean Plots")
 (Outcome ~ Factor) |> plotData(add = TRUE, offset = 0, pch = 95, method = "overplot")
 ```
 
 Obtain bean plots using one call.
 
-```{r, OneWay-Data-BeansB}
+```{r, OneWay-Data-BeansB, fig.alt="Bean Plots"}
 (Outcome ~ Factor) |> plotBeans()
 ```
 
@@ -124,7 +124,7 @@ Obtain bean plots using one call.
 
 Build raincloud plots using multiple basic plot calls.
 
-```{r, OneWay-Data-RaincloudsA}
+```{r, OneWay-Data-RaincloudsA, fig.alt="Raincloud Plots"}
 (Outcome ~ Factor) |> plotDensity(main = "Raincloud Plots", offset = .1)
 (Outcome ~ Factor) |> plotBoxes(add = TRUE, values = FALSE)
 (Outcome ~ Factor) |> plotData(add = TRUE, method = "jitter", offset = -.15)
@@ -132,6 +132,6 @@ Build raincloud plots using multiple basic plot calls.
 
 Obtain raincloud plots using one call.
 
-```{r, OneWay-Data-RaincloudsB}
+```{r, OneWay-Data-RaincloudsB, fig.alt="Raincloud Plots"}
 (Outcome ~ Factor) |> plotRainclouds()
 ```

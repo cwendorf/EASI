@@ -45,7 +45,7 @@ Plotting data points is often a first step in exploring data. Data points obtain
 (RepeatedData) |> plotData(offset = 0, method = "swarm", connect = TRUE)
 ```
 
-![Repeated Data Dataplot](figures/Repeated-Data-Dataplot-1.png)
+![Building Layered Plots](figures/Repeated-Data-Dataplot-1.png)
 
 To make the plots more informative, it is often desirable to layer multiple elements on the same plot. This can be done in a couple of ways.
 
@@ -58,7 +58,7 @@ The typical way to build a plot is to use separate calls for each plotting eleme
 (RepeatedData) |> plotBoxes(add = TRUE)
 ```
 
-![Repeated Data Addplot A](figures/Repeated-Data-AddplotA-1.png)
+![Using Separate Calls](figures/Repeated-Data-AddplotA-1.png)
 
 This can be simplified by using an "add" version of the function call instead of using the longer "add" argument for the function call. Note that additional arguments can be used to alter the plots.
 
@@ -67,7 +67,7 @@ This can be simplified by using an "add" version of the function call instead of
 (RepeatedData) |> addBoxes()
 ```
 
-![Exploration Repeated Addplot B](figures/Exploration-Repeated-AddplotB-1.png)
+![Using Separate Calls](figures/Exploration-Repeated-AddplotB-1.png)
 
 #### Using Passthrough Capabilities
 
@@ -77,7 +77,7 @@ Rather than separate lines for function calls, all plotting elements have passth
 (RepeatedData) |> plotData(main = "Data and Boxplots") |> addBoxes(values = FALSE)
 ```
 
-![Repeated Data Passthrough A](figures/Repeated-Data-PassthroughA-1.png)
+![Using Passthrough Capabilities](figures/Repeated-Data-PassthroughA-1.png)
 
 As a second example, plot the frequency distributions as histograms and add the summary statistics. The bars represent standard deviations, with dotted lines as the default but solid lines representing the sides with more skew.
 
@@ -85,7 +85,7 @@ As a second example, plot the frequency distributions as histograms and add the 
 (RepeatedData) |> plotFrequencies(main = "Frequencies and Summary Statistics for the Data") |> addMoments()
 ```
 
-![Repeated Data Passthrough B](figures/Repeated-Data-PassthroughB-1.png)
+![Using Passthrough Capabilities](figures/Repeated-Data-PassthroughB-1.png)
 
 ### Common Layered Plots
 
@@ -100,7 +100,7 @@ Build violin plots using multiple basic plot calls.
 (RepeatedData) |> plotBoxes(add = TRUE, values = FALSE)
 ```
 
-![Repeated Data Violins A](figures/Repeated-Data-ViolinsA-1.png)
+![Violin Plots](figures/Repeated-Data-ViolinsA-1.png)
 
 Obtain violin plots using one call.
 
@@ -108,7 +108,7 @@ Obtain violin plots using one call.
 (RepeatedData) |> plotViolins()
 ```
 
-![Repeated Data Violins B](figures/Repeated-Data-ViolinsB-1.png)
+![Violin Plots](figures/Repeated-Data-ViolinsB-1.png)
 
 #### Bean Plots
 
@@ -119,7 +119,7 @@ Build bean plots using multiple basic plot calls.
 (RepeatedData) |> plotData(add = TRUE, offset = 0, pch = 95, method = "overplot")
 ```
 
-![Repeated Data Beans A](figures/Repeated-Data-BeansA-1.png)
+![Bean Plots](figures/Repeated-Data-BeansA-1.png)
 
 Obtain bean plots using one call.
 
@@ -127,7 +127,7 @@ Obtain bean plots using one call.
 (RepeatedData) |> plotBeans()
 ```
 
-![Repeated Data Beans B](figures/Repeated-Data-BeansB-1.png)
+![Bean Plots](figures/Repeated-Data-BeansB-1.png)
 
 #### Raincloud Plots
 
@@ -139,7 +139,7 @@ Build raincloud plots using multiple basic plot calls.
 (RepeatedData) |> plotData(add = TRUE, method = "jitter", offset = -.15)
 ```
 
-![Repeated Data Rainclouds A](figures/Repeated-Data-RaincloudsA-1.png)
+![Raincloud Plots](figures/Repeated-Data-RaincloudsA-1.png)
 
 Obtain raincloud plots using one call.
 
@@ -147,4 +147,4 @@ Obtain raincloud plots using one call.
 (RepeatedData) |> plotRainclouds()
 ```
 
-![Repeated Data Rainclouds B](figures/Repeated-Data-RaincloudsB-1.png)
+![Raincloud Plots](figures/Repeated-Data-RaincloudsB-1.png)

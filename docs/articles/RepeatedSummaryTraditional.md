@@ -89,7 +89,7 @@ Provide a traditional plot of the confidence intervals for the pairwise comparis
 (RepeatedMoments) |> plotPairwise(RepeatedCorr, line = 0, values = FALSE)
 ```
 
-![Repeated Summary Pairwise](figures/Repeated-Summary-Pairwise-1.png)
+![Confidence Intervals](figures/Repeated-Summary-Pairwise-1.png)
 
 Provide a diffogram (plot of means and the confidence intervals for the pairwise comparisons).
 
@@ -97,7 +97,7 @@ Provide a diffogram (plot of means and the confidence intervals for the pairwise
 (RepeatedMoments) |> plotPairwiseDiffogram(RepeatedCorr)
 ```
 
-![Repeated Summary Pairwise Diffogram](figures/Repeated-Summary-PairwiseDiffogram-1.png)
+![Confidence Intervals](figures/Repeated-Summary-PairwiseDiffogram-1.png)
 
 #### Significance Tests
 
@@ -131,7 +131,7 @@ Plot the intervals.
 (RepeatedMoments) |> plotRelational(RepeatedCorr)
 ```
 
-![Repeated Summary Relational](figures/Repeated-Summary-Relational-1.png)
+![Analyses of Relational Intervals](figures/Repeated-Summary-Relational-1.png)
 
 ### Analyses of Post Hoc Comparisons
 
@@ -151,7 +151,7 @@ Provide a traditional plot of the confidence intervals for the post hoc comparis
 (RepeatedMoments) |> plotPosthoc(RepeatedCorr, line = 0, values = FALSE)
 ```
 
-![Repeated Summary Posthoc](figures/Repeated-Summary-Posthoc-1.png)
+![Confidence Intervals](figures/Repeated-Summary-Posthoc-1.png)
 
 Provide a diffogram (plot of means and the confidence intervals for the post hoc comparisons).
 
@@ -159,7 +159,7 @@ Provide a diffogram (plot of means and the confidence intervals for the post hoc
 (RepeatedMoments) |> plotPosthocDiffogram(RepeatedCorr)
 ```
 
-![Repeated Summary Posthoc Diffogram](figures/Repeated-Summary-PosthocDiffogram-1.png)
+![Confidence Intervals](figures/Repeated-Summary-PosthocDiffogram-1.png)
 
 #### Significance Tests
 

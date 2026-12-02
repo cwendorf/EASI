@@ -94,7 +94,7 @@ This code will provide a table of confidence intervals for each of the regressio
 
 This code will produce a graph of the confidence intervals for each of the regression coefficients.
 
-```{r, Bivariate-Summary-CoefficientsA}
+```{r, Bivariate-Summary-CoefficientsA, fig.alt="Confidence Intervals"}
 (BivariateSummary) |> plotCoefficients(BivariateCorr)
 ```
 
@@ -106,7 +106,7 @@ The code defaults to 95% confidence intervals. This can be changed if desired.
 
 For the graph, it is possible to plot just coefficients for the predictors (minus the intercept) in addition to changing the confidence level. A comparison line and region of practical equivalence can also be added.
 
-```{r, Bivariate-Summary-CoefficientsB}
+```{r, Bivariate-Summary-CoefficientsB, fig.alt="Confidence Intervals"}
 (BivariateSummary) |> plotCoefficients(BivariateCorr, conf.level = .99, line = 0, rope = c(-.5, .5), intercept = FALSE)
 ```
 
@@ -140,7 +140,7 @@ This section provides analyses of individual predicted values.
 
 This code produces a plot of the regression line (with confidence and prediction intervals suppressed).
 
-```{r, Bivariate-Summary-LineA}
+```{r, Bivariate-Summary-LineA, fig.alt="Regression Line"}
 (BivariateSummary) |> plotLine(BivariateCorr, interval = "none")
 ```
 
@@ -154,12 +154,12 @@ This code provides estimates confidence and prediction limits for a specific val
 
 This code plots the confidence interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
-```{r, Bivariate-Summary-ConfidenceA}
+```{r, Bivariate-Summary-ConfidenceA, fig.alt="Confidence and Prediction Intervals"}
 (BivariateSummary) |> plotLine(BivariateCorr, value = 8, interval = "confidence")
 ```
 
 This code plots the prediction interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
-```{r, Bivariate-Summary-ConfidenceB}
+```{r, Bivariate-Summary-ConfidenceB, fig.alt="Confidence and Prediction Intervals"}
 (BivariateSummary) |> plotLine(BivariateCorr, value = 8, interval = "prediction")
 ```

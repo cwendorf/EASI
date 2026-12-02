@@ -60,8 +60,8 @@ This code will produce a graph of the confidence intervals for each level of the
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotMeans()
 ```
 
-![Factorial Data Means A](figures/Factorial-Data-MeansA-1.png)
-![Factorial Data Means A (plot 2)](figures/Factorial-Data-MeansA-2.png)
+![Confidence Intervals](figures/Factorial-Data-MeansA-1.png)
+![Confidence Intervals](figures/Factorial-Data-MeansA-2.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -75,8 +75,8 @@ For the graph, it is possible to add a comparison line to represent a population
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
-![Factorial Data Means B](figures/Factorial-Data-MeansB-1.png)
-![Factorial Data Means B (plot 2)](figures/Factorial-Data-MeansB-2.png)
+![Confidence Intervals](figures/Factorial-Data-MeansB-1.png)
+![Confidence Intervals](figures/Factorial-Data-MeansB-2.png)
 
 #### Significance Tests
 
@@ -124,8 +124,8 @@ This code obtains and plots the confidence intervals for the mean difference in 
 (Outcome ~ FactorA) |> focus(A1, A2) |> describeMoments(by = FactorB) |> plotDifference()
 ```
 
-![Factorial Data Difference A](figures/Factorial-Data-DifferenceA-1.png)
-![Factorial Data Difference A (plot 2)](figures/Factorial-Data-DifferenceA-2.png)
+![Confidence Intervals](figures/Factorial-Data-DifferenceA-1.png)
+![Confidence Intervals](figures/Factorial-Data-DifferenceA-2.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -139,8 +139,8 @@ Once again, the confidence levels can be changed away from the default and a com
 (Outcome ~ FactorA) |> focus(A1, A2) |> describeMoments(by = FactorB) |> plotDifference(conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![Factorial Data Difference B](figures/Factorial-Data-DifferenceB-1.png)
-![Factorial Data Difference B (plot 2)](figures/Factorial-Data-DifferenceB-2.png)
+![Confidence Intervals](figures/Factorial-Data-DifferenceB-1.png)
+![Confidence Intervals](figures/Factorial-Data-DifferenceB-2.png)
 
 If you wish, you can get the confidence intervals for the means and the mean difference in one command.
 
@@ -154,8 +154,8 @@ This code produces a difference plot using the confidence intervals for the mean
 (Outcome ~ FactorA) |> focus(A1, A2) |> describeMoments(by = FactorB) |> plotComparison()
 ```
 
-![Factorial Data Comparison A](figures/Factorial-Data-ComparisonA-1.png)
-![Factorial Data Comparison A (plot 2)](figures/Factorial-Data-ComparisonA-2.png)
+![Confidence Intervals](figures/Factorial-Data-ComparisonA-1.png)
+![Confidence Intervals](figures/Factorial-Data-ComparisonA-2.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -169,8 +169,8 @@ Once again, the confidence levels can be changed away from the default and a reg
 (Outcome ~ FactorA) |> focus(A1, A2) |> describeMoments(by = FactorB) |> plotComparison(conf.level = .99, rope = c(-2, 2))
 ```
 
-![Factorial Data Comparison B](figures/Factorial-Data-ComparisonB-1.png)
-![Factorial Data Comparison B (plot 2)](figures/Factorial-Data-ComparisonB-2.png)
+![Confidence Intervals](figures/Factorial-Data-ComparisonB-1.png)
+![Confidence Intervals](figures/Factorial-Data-ComparisonB-2.png)
 
 #### Significance Tests
 
@@ -218,8 +218,8 @@ This code obtains and plots the confidence intervals for the groups and the mean
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotContrast(contrast = c(-1, .5, .5))
 ```
 
-![Factorial Data Contrast A](figures/Factorial-Data-ContrastA-1.png)
-![Factorial Data Contrast A (plot 2)](figures/Factorial-Data-ContrastA-2.png)
+![Confidence Intervals](figures/Factorial-Data-ContrastA-1.png)
+![Confidence Intervals](figures/Factorial-Data-ContrastA-2.png)
 
 As in all other cases, the default value of the confidence interval can be changed.
 
@@ -233,8 +233,8 @@ The width of the confidence interval for the contrast can be altered and a compa
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotContrast(contrast = c(-1, .5, .5), conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![Factorial Data Contrast B](figures/Factorial-Data-ContrastB-1.png)
-![Factorial Data Contrast B (plot 2)](figures/Factorial-Data-ContrastB-2.png)
+![Confidence Intervals](figures/Factorial-Data-ContrastB-1.png)
+![Confidence Intervals](figures/Factorial-Data-ContrastB-2.png)
 
 If you wish, you can get the confidence intervals for the mean subsets and the mean contrast in one command.
 
@@ -248,8 +248,8 @@ This code produces a difference plot using the confidence intervals for the mean
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotSubsets(contrast = c(-1, .5, .5))
 ```
 
-![Factorial Data Subsets A](figures/Factorial-Data-SubsetsA-1.png)
-![Factorial Data Subsets A (plot 2)](figures/Factorial-Data-SubsetsA-2.png)
+![Confidence Intervals](figures/Factorial-Data-SubsetsA-1.png)
+![Confidence Intervals](figures/Factorial-Data-SubsetsA-2.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -263,8 +263,8 @@ Once again, the confidence levels can be changed away from the default and a reg
 (Outcome ~ FactorA) |> describeMoments(by = FactorB) |> plotSubsets(contrast = c(-1, .5, .5), labels = c("Level1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
-![Factorial Data Subsets B](figures/Factorial-Data-SubsetsB-1.png)
-![Factorial Data Subsets B (plot 2)](figures/Factorial-Data-SubsetsB-2.png)
+![Confidence Intervals](figures/Factorial-Data-SubsetsB-1.png)
+![Confidence Intervals](figures/Factorial-Data-SubsetsB-2.png)
 
 #### Significance Tests
 
@@ -307,7 +307,7 @@ Identify a 2 x 2 interaction of interest (in this case, two levels of FactorA an
 (Outcome ~ FactorA) |> focus(A1, A2) |> plotInteraction(by = FactorB)
 ```
 
-![Factorial Data Interaction](figures/Factorial-Data-Interaction-1.png)
+![Confidence Intervals](figures/Factorial-Data-Interaction-1.png)
 
 #### Significance Tests
 

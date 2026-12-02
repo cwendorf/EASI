@@ -90,7 +90,7 @@ This code will produce a graph of the confidence intervals for each of the regre
 (BivariateSummary) |> plotCoefficients(BivariateCorr)
 ```
 
-![Bivariate Summary Coefficients A](figures/Bivariate-Summary-CoefficientsA-1.png)
+![Confidence Intervals](figures/Bivariate-Summary-CoefficientsA-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -104,7 +104,7 @@ For the graph, it is possible to plot just coefficients for the predictors (minu
 (BivariateSummary) |> plotCoefficients(BivariateCorr, conf.level = .99, line = 0, rope = c(-.5, .5), intercept = FALSE)
 ```
 
-![Bivariate Summary Coefficients B](figures/Bivariate-Summary-CoefficientsB-1.png)
+![Confidence Intervals](figures/Bivariate-Summary-CoefficientsB-1.png)
 
 #### Significance Tests
 
@@ -140,7 +140,7 @@ This code produces a plot of the regression line (with confidence and prediction
 (BivariateSummary) |> plotLine(BivariateCorr, interval = "none")
 ```
 
-![Bivariate Summary Line A](figures/Bivariate-Summary-LineA-1.png)
+![Regression Line](figures/Bivariate-Summary-LineA-1.png)
 
 #### Confidence and Prediction Intervals
 
@@ -156,7 +156,7 @@ This code plots the confidence interval associated with the regression line and 
 (BivariateSummary) |> plotLine(BivariateCorr, value = 8, interval = "confidence")
 ```
 
-![Bivariate Summary Confidence A](figures/Bivariate-Summary-ConfidenceA-1.png)
+![Confidence and Prediction Intervals](figures/Bivariate-Summary-ConfidenceA-1.png)
 
 This code plots the prediction interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
@@ -164,4 +164,4 @@ This code plots the prediction interval associated with the regression line and 
 (BivariateSummary) |> plotLine(BivariateCorr, value = 8, interval = "prediction")
 ```
 
-![Bivariate Summary Confidence B](figures/Bivariate-Summary-ConfidenceB-1.png)
+![Confidence and Prediction Intervals](figures/Bivariate-Summary-ConfidenceB-1.png)

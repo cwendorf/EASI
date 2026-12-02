@@ -51,7 +51,7 @@ This code will produce a graph of the confidence intervals for each level of the
 (OneWayMoments) |> plotMeans()
 ```
 
-![One Way Summary Means A](figures/OneWay-Summary-MeansA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-MeansA-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -65,7 +65,7 @@ For the graph, it is possible to add a comparison line to represent a population
 (OneWayMoments) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
-![One Way Summary Means B](figures/OneWay-Summary-MeansB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-MeansB-1.png)
 
 #### Significance Tests
 
@@ -113,7 +113,7 @@ This code obtains and plots the confidence intervals for the mean difference in 
 (OneWayMoments) |> focus("Level1", "Level2") |> plotDifference()
 ```
 
-![One Way Summary Difference A](figures/OneWay-Summary-DifferenceA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-DifferenceA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -127,7 +127,7 @@ Once again, the confidence levels can be changed away from the default and a com
 (OneWayMoments) |> focus("Level1", "Level2") |> plotDifference(conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![One Way Summary Difference B](figures/OneWay-Summary-DifferenceB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-DifferenceB-1.png)
 
 If you wish, you can get the confidence intervals for the means and the mean difference in one command.
 
@@ -141,7 +141,7 @@ This code produces a difference plot using the confidence intervals for the mean
 (OneWayMoments) |> focus("Level1", "Level2") |> plotComparison()
 ```
 
-![One Way Summary Comparison A](figures/OneWay-Summary-ComparisonA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ComparisonA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -155,7 +155,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (OneWayMoments) |> focus("Level1", "Level2") |> plotComparison(conf.level = .99, rope = c(-2, 2))
 ```
 
-![One Way Summary Comparison B](figures/OneWay-Summary-ComparisonB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ComparisonB-1.png)
 
 #### Significance Test
 
@@ -203,7 +203,7 @@ This code obtains and plots the confidence intervals for the groups and the mean
 (OneWayMoments) |> plotContrast(contrast = c(-1, .5, .5))
 ```
 
-![One Way Summary Contrast A](figures/OneWay-Summary-ContrastA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ContrastA-1.png)
 
 As in all other cases, the default value of the confidence interval can be changed.
 
@@ -217,7 +217,7 @@ The width of the confidence interval for the contrast can be altered and a compa
 (OneWayMoments) |> plotContrast(contrast = c(-1, .5, .5), conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![One Way Summary Contrast B](figures/OneWay-Summary-ContrastB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ContrastB-1.png)
 
 If you wish, you can get the confidence intervals for the mean subsets and the mean contrast in one command.
 
@@ -231,7 +231,7 @@ This code produces a difference plot using the confidence intervals for the mean
 (OneWayMoments) |> plotSubsets(contrast = c(-1, .5, .5))
 ```
 
-![One Way Summary Subsets A](figures/OneWay-Summary-SubsetsA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-SubsetsA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -245,7 +245,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (OneWayMoments) |> plotSubsets(contrast = c(-1, .5, .5), labels = c("Level1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
-![One Way Summary Subsets B](figures/OneWay-Summary-SubsetsB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-SubsetsB-1.png)
 
 #### Significance Test
 
@@ -288,7 +288,7 @@ Create a single contrast to compare the first group to the grand mean (which req
 (OneWayMoments) |> plotContrast(contrast = c(2/3, -1/3, -1/3))
 ```
 
-![One Way Summary Complex A](figures/OneWay-Summary-ComplexA-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ComplexA-1.png)
 
 Rather than setting just one contrast, set two contrasts: one for the Grand Mean and one for Level 1. Estimate and plot the confidence intervals for each contrast and the difference between contrasts.
 
@@ -297,7 +297,7 @@ Rather than setting just one contrast, set two contrasts: one for the Grand Mean
 (OneWayMoments) |> plotComplex(contrast1 = c(1/3, 1/3, 1/3), contrast2 = c(1, 0, 0), labels = c("GrandMean", "L1Only"))
 ```
 
-![One Way Summary Complex B](figures/OneWay-Summary-ComplexB-1.png)
+![Confidence Intervals](figures/OneWay-Summary-ComplexB-1.png)
 
 #### Significance Tests
 

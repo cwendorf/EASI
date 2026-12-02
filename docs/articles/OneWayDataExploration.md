@@ -45,7 +45,7 @@ Plotting data points is often a first step in exploring data.
 (Outcome ~ Factor) |> plotData(offset = 0, method = "swarm")
 ```
 
-![One Way Data Dataplot](figures/OneWay-Data-Dataplot-1.png)
+![Building Layered Plots](figures/OneWay-Data-Dataplot-1.png)
 
 To make the plots more informative, it is often desirable to layer multiple elements on the same plot. This can be done in a couple of ways.
 
@@ -58,7 +58,7 @@ The typical way to build a plot is to use separate calls for each plotting eleme
 (Outcome ~ Factor) |> plotBoxes(add = TRUE)
 ```
 
-![One Way Data Addplot A](figures/OneWay-Data-AddplotA-1.png)
+![Using Separate Calls](figures/OneWay-Data-AddplotA-1.png)
 
 This can be simplified by using an "add" version of the function call instead of using the longer "add" argument for the function call. Note that additional arguments can be used to alter the plots.
 
@@ -67,7 +67,7 @@ This can be simplified by using an "add" version of the function call instead of
 (Outcome ~ Factor) |> addBoxes()
 ```
 
-![One Way Data Addplot B](figures/OneWay-Data-AddplotB-1.png)
+![Using Separate Calls](figures/OneWay-Data-AddplotB-1.png)
 
 #### Using Passthrough Capabilities
 
@@ -77,7 +77,7 @@ Rather than separate lines for function calls, all plotting elements have passth
 (Outcome ~ Factor) |> plotData(main = "Data and Boxplots") |> addBoxes(values = FALSE)
 ```
 
-![One Way Data Passthrough A](figures/OneWay-Data-PassthroughA-1.png)
+![Using Passthrough Capabilities](figures/OneWay-Data-PassthroughA-1.png)
 
 As a second example, plot the frequency distributions as histograms and add the summary statistics. The bars represent standard deviations, with dotted lines as the default but solid lines representing the sides with more skew.
 
@@ -85,7 +85,7 @@ As a second example, plot the frequency distributions as histograms and add the 
 (Outcome ~ Factor) |> plotFrequencies(main = "Frequencies and Summary Statistics for the Data") |> addMoments()
 ```
 
-![One Way Data Passthrough B](figures/OneWay-Data-PassthroughB-1.png)
+![Using Passthrough Capabilities](figures/OneWay-Data-PassthroughB-1.png)
 
 ### Common Layered Plots
 
@@ -100,7 +100,7 @@ Build violin plots using multiple basic plot calls.
 (Outcome ~ Factor) |> plotBoxes(add = TRUE, values = FALSE)
 ```
 
-![One Way Data Violins A](figures/OneWay-Data-ViolinsA-1.png)
+![Violin Plots](figures/OneWay-Data-ViolinsA-1.png)
 
 Obtain violin plots using one call.
 
@@ -108,7 +108,7 @@ Obtain violin plots using one call.
 (Outcome ~ Factor) |> plotViolins()
 ```
 
-![One Way Data Violins B](figures/OneWay-Data-ViolinsB-1.png)
+![Violin Plots](figures/OneWay-Data-ViolinsB-1.png)
 
 #### Bean Plots
 
@@ -119,7 +119,7 @@ Build bean plots using multiple basic plot calls.
 (Outcome ~ Factor) |> plotData(add = TRUE, offset = 0, pch = 95, method = "overplot")
 ```
 
-![One Way Data Beans A](figures/OneWay-Data-BeansA-1.png)
+![Bean Plots](figures/OneWay-Data-BeansA-1.png)
 
 Obtain bean plots using one call.
 
@@ -127,7 +127,7 @@ Obtain bean plots using one call.
 (Outcome ~ Factor) |> plotBeans()
 ```
 
-![One Way Data Beans B](figures/OneWay-Data-BeansB-1.png)
+![Bean Plots](figures/OneWay-Data-BeansB-1.png)
 
 #### Raincloud Plots
 
@@ -139,7 +139,7 @@ Build raincloud plots using multiple basic plot calls.
 (Outcome ~ Factor) |> plotData(add = TRUE, method = "jitter", offset = -.15)
 ```
 
-![One Way Data Rainclouds A](figures/OneWay-Data-RaincloudsA-1.png)
+![Raincloud Plots](figures/OneWay-Data-RaincloudsA-1.png)
 
 Obtain raincloud plots using one call.
 
@@ -147,4 +147,4 @@ Obtain raincloud plots using one call.
 (Outcome ~ Factor) |> plotRainclouds()
 ```
 
-![One Way Data Rainclouds B](figures/OneWay-Data-RaincloudsB-1.png)
+![Raincloud Plots](figures/OneWay-Data-RaincloudsB-1.png)

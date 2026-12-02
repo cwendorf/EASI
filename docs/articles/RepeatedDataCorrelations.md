@@ -44,7 +44,7 @@ This code provides a scatterplot for the bivariate relationship.
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter()
 ```
 
-![Correlation Data Scatter A](figures/Correlation-Data-ScatterA-1.png)
+![Scatterlot and Confidence Ellipse](figures/Correlation-Data-ScatterA-1.png)
 
 This code provides a scatterplot along with a 95% confidence ellipse for the data.
 
@@ -52,7 +52,7 @@ This code provides a scatterplot along with a 95% confidence ellipse for the dat
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter(ellipse = TRUE)
 ```
 
-![Correlations Data Scatter B](figures/Correlations-Data-ScatterB-1.png)
+![Scatterlot and Confidence Ellipse](figures/Correlations-Data-ScatterB-1.png)
 
 The ellipse can be altered for different confidence levels.
 
@@ -60,7 +60,7 @@ The ellipse can be altered for different confidence levels.
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter(ellipse = TRUE, conf.level = .99)
 ```
 
-![Correlations Data Scatter C](figures/Correlations-Data-ScatterC-1.png)
+![Scatterlot and Confidence Ellipse](figures/Correlations-Data-ScatterC-1.png)
 
 #### Confidence Interval
 
@@ -76,7 +76,7 @@ This code will produce a graph of the confidence interval for the correlation.
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotCorrelations()
 ```
 
-![Correlations Data Intervals A](figures/Correlations-Data-IntervalsA-1.png)
+![Confidence Interval](figures/Correlations-Data-IntervalsA-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -90,7 +90,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-![Correlations Data Intervals B](figures/Correlations-Data-IntervalsB-1.png)
+![Confidence Interval](figures/Correlations-Data-IntervalsB-1.png)
 
 #### Significance Test
 
@@ -118,7 +118,7 @@ This code will produce a graph of the confidence intervals for the correlations.
 (RepeatedData) |> plotCorrelations()
 ```
 
-![Correlations Data Intervals C](figures/Correlations-Data-IntervalsC-1.png)
+![Confidence Intervals](figures/Correlations-Data-IntervalsC-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -132,7 +132,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedData) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-![Correlations Data Intervals D](figures/Correlations-Data-IntervalsD-1.png)
+![Confidence Intervals](figures/Correlations-Data-IntervalsD-1.png)
 
 #### Significance Tests
 

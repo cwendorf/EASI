@@ -79,7 +79,7 @@ Provide a traditional plot of the confidence intervals for the pairwise comparis
 (OneWayMoments) |> plotPairwise(line = 0, values = FALSE)
 ```
 
-![One Way Summary Pairwise](figures/OneWay-Summary-Pairwise-1.png)
+![Confidence Intervals](figures/OneWay-Summary-Pairwise-1.png)
 
 Provide a diffogram (plot of means and the confidence intervals for the pairwise comparisons).
 
@@ -87,7 +87,7 @@ Provide a diffogram (plot of means and the confidence intervals for the pairwise
 (OneWayMoments) |> plotPairwiseDiffogram()
 ```
 
-![One Way Summary Pairwise Diffogram](figures/OneWay-Summary-PairwiseDiffogram-1.png)
+![Confidence Intervals](figures/OneWay-Summary-PairwiseDiffogram-1.png)
 
 #### Significance Tests
 
@@ -121,7 +121,7 @@ Plot the intervals.
 (OneWayMoments) |> plotRelational()
 ```
 
-![One Way Summary Relational](figures/OneWay-Summary-Relational-1.png)
+![Analyses of Relational Intervals](figures/OneWay-Summary-Relational-1.png)
 
 ### Analyses of Post Hoc Comparisons
 
@@ -141,7 +141,7 @@ Provide a traditional plot of the confidence intervals for the post hoc comparis
 (OneWayMoments) |> plotPosthoc(line = 0, values = FALSE)
 ```
 
-![One Way Summary Posthoc](figures/OneWay-Summary-Posthoc-1.png)
+![Confidence Intervals](figures/OneWay-Summary-Posthoc-1.png)
 
 Provide a diffogram (plot of means and the confidence intervals for the post hoc comparisons).
 
@@ -149,7 +149,7 @@ Provide a diffogram (plot of means and the confidence intervals for the post hoc
 (OneWayMoments) |> plotPosthocDiffogram()
 ```
 
-![One Way Summary Posthoc Diffogram](figures/OneWay-Summary-PosthocDiffogram-1.png)
+![Confidence Intervals](figures/OneWay-Summary-PosthocDiffogram-1.png)
 
 #### Significance Tests
 

@@ -82,13 +82,13 @@ Obtain interval estimates for the pairwise comparisons.
 
 Provide a traditional plot of the confidence intervals for the pairwise comparisons (including a line that represents no difference for the comparisons).
 
-```{r, OneWay-Data-Pairwise}
+```{r, OneWay-Data-Pairwise, fig.alt="Confidence Intervals"}
 (Outcome ~ Factor) |> plotPairwise(line = 0, values = FALSE)
 ```
 
 Provide a diffogram (plot of means and the confidence intervals for the pairwise comparisons).
 
-```{r, OneWay-Data-PairwiseDiffogram}
+```{r, OneWay-Data-PairwiseDiffogram, fig.alt="Confidence Intervals"}
 (Outcome ~ Factor) |> plotPairwiseDiffogram()
 ```
 
@@ -120,7 +120,7 @@ Provide estimates of the arelational and relational intervals.
 
 Plot the intervals.
 
-```{r, OneWay-Data-Relational}
+```{r, OneWay-Data-Relational, fig.alt="Analyses of Relational Intervals"}
 (Outcome ~ Factor) |> plotRelational()
 ```
 
@@ -138,13 +138,13 @@ Obtain interval estimates for the post hoc comparisons.
 
 Provide a traditional plot of the confidence intervals for the post hoc comparisons (including a line that represents no difference for the comparisons).
 
-```{r, OneWay-Data-Posthoc}
+```{r, OneWay-Data-Posthoc, fig.alt="Confidence Intervals"}
 (Outcome ~ Factor) |> plotPosthoc(line = 0, values = FALSE)
 ```
 
 Provide a diffogram (plot of means and the confidence intervals for the post hoc comparisons).
 
-```{r, OneWay-Data-PosthocDiffogram}
+```{r, OneWay-Data-PosthocDiffogram, fig.alt="Confidence Intervals"}
 (Outcome ~ Factor) |> plotPosthocDiffogram()
 ```
 

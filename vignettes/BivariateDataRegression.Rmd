@@ -86,7 +86,7 @@ This code will provide a table of confidence intervals for each of the regressio
 
 This code will produce a graph of the confidence intervals for each of the regression coefficients.
 
-```{r, Bivariate-Data-CoefficientsA}
+```{r, Bivariate-Data-CoefficientsA, fig.alt="Confidence Intervals"}
 (BivariateData) |> plotCoefficients()
 ```
 
@@ -98,7 +98,7 @@ The code defaults to 95% confidence intervals. This can be changed if desired.
 
 For the graph, it is possible to plot just coefficients for the predictors (minus the intercept) in addition to changing the confidence level. A comparison line and region of practical equivalence can also be added.
 
-```{r, Bivariate-Data-CoefficientsB}
+```{r, Bivariate-Data-CoefficientsB, fig.alt="Confidence Intervals"}
 (BivariateData) |> plotCoefficients(conf.level = .99, line = 0, rope = c(-.5, .5), intercept = FALSE)
 ```
 
@@ -132,13 +132,13 @@ This section provides analyses of individual predicted values.
 
 This code produces a plot of the regression line (with confidence and prediction intervals suppressed).
 
-```{r, Bivariate-Data-LineA}
+```{r, Bivariate-Data-LineA, fig.alt="Regression Line"}
 (BivariateData) |> plotLine(interval = "none")
 ```
 
 This code adds a scatter of data points to the regression plot.
 
-```{r, Bivariate-Data-LineB}
+```{r, Bivariate-Data-LineB, fig.alt="Regression Line"}
 (BivariateData) |> plotLine(interval = "none", points = TRUE)
 ```
 
@@ -152,12 +152,12 @@ This code provides estimates confidence and prediction limits for a specific val
 
 This code plots the confidence interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
-```{r, Bivariate-Data-ConfidenceA}
+```{r, Bivariate-Data-ConfidenceA, fig.alt="Confidence and Prediction Intervals"}
 (BivariateData) |> plotLine(value = 8, interval = "confidence")
 ```
 
 This code plots the prediction interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
-```{r, Bivariate-Data-ConfidenceB}
+```{r, Bivariate-Data-ConfidenceB, fig.alt="Confidence and Prediction Intervals"}
 (BivariateData) |> plotLine(value = 8, interval = "prediction")
 ```

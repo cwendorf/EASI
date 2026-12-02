@@ -57,7 +57,7 @@ This code will produce a graph of the confidence intervals for each level of the
 (RepeatedData) |> plotMeans()
 ```
 
-![Repeated Data Means A](figures/Repeated-Data-MeansA-1.png)
+![Confidence Intervals](figures/Repeated-Data-MeansA-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -71,7 +71,7 @@ For the graph, it is possible to add a comparison line to represent a population
 (RepeatedData) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
-![Repeated Data Means B](figures/Repeated-Data-MeansB-1.png)
+![Confidence Intervals](figures/Repeated-Data-MeansB-1.png)
 
 #### Significance Tests
 
@@ -119,7 +119,7 @@ This code obtains and plots the confidence intervals for the mean difference in 
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotDifference()
 ```
 
-![Repeated Data Difference A](figures/Repeated-Data-DifferenceA-1.png)
+![Confidence Intervals](figures/Repeated-Data-DifferenceA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -133,7 +133,7 @@ Once again, the confidence levels can be changed away from the default and a com
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotDifference(conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![Repeated Data Difference B](figures/Repeated-Data-DifferenceB-1.png)
+![Confidence Intervals](figures/Repeated-Data-DifferenceB-1.png)
 
 If you wish, you can get the confidence intervals for the means and the mean difference in one command.
 
@@ -147,7 +147,7 @@ This code produces a difference plot using the confidence intervals for the mean
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotComparison()
 ```
 
-![Repeated Data Comparison A](figures/Repeated-Data-ComparisonA-1.png)
+![Confidence Intervals](figures/Repeated-Data-ComparisonA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -161,7 +161,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotComparison(conf.level = .99, rope = c(-2, 2))
 ```
 
-![Repeated Data Comparison B](figures/Repeated-Data-ComparisonB-1.png)
+![Confidence Intervals](figures/Repeated-Data-ComparisonB-1.png)
 
 #### Significance Test
 
@@ -209,7 +209,7 @@ This code obtains and plots the confidence intervals for the mean difference in 
 (RepeatedData) |> plotContrast(contrast = c(-1, .5, .5))
 ```
 
-![Repeated Data Contrast A](figures/Repeated-Data-ContrastA-1.png)
+![Confidence Intervals](figures/Repeated-Data-ContrastA-1.png)
 
 As in all other cases, the default value of the confidence interval can be changed.
 
@@ -223,7 +223,7 @@ The width of the confidence interval for the contrast can be altered and a compa
 (RepeatedData) |> plotContrast(contrast = c(-1, .5, .5), conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
-![Repeated Data Contrast B](figures/Repeated-Data-ContrastB-1.png)
+![Confidence Intervals](figures/Repeated-Data-ContrastB-1.png)
 
 If you wish, you can get the confidence intervals for the mean subsets and the mean contrast in one command.
 
@@ -237,7 +237,7 @@ This code produces a difference plot using the confidence intervals for the mean
 (RepeatedData) |> plotSubsets(contrast = c(-1, .5, .5))
 ```
 
-![Repeated Data Subsets A](figures/Repeated-Data-SubsetsA-1.png)
+![Confidence Intervals](figures/Repeated-Data-SubsetsA-1.png)
 
 Of course, you can change the confidence level from the default 95% if desired.
 
@@ -251,7 +251,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (RepeatedData) |> plotSubsets(contrast = c(-1, .5, .5), labels = c("Outcome1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
-![Repeated Data Subsets B](figures/Repeated-Data-SubsetsB-1.png)
+![Confidence Intervals](figures/Repeated-Data-SubsetsB-1.png)
 
 #### Significance Test
 
@@ -294,7 +294,7 @@ Create a single contrast to compare the first variable to the grand mean (which 
 (RepeatedData) |> plotContrast(contrast = c(2/3, -1/3, -1/3))
 ```
 
-![Repeated Data Complex A](figures/Repeated-Data-ComplexA-1.png)
+![Confidence Intervals](figures/Repeated-Data-ComplexA-1.png)
 
 Rather than setting just one contrast, set two contrasts: one for the Grand Mean and one for Level 1. Estimate and plot the confidence intervals for each contrast and the difference between contrasts.
 
@@ -303,7 +303,7 @@ Rather than setting just one contrast, set two contrasts: one for the Grand Mean
 (RepeatedData) |> plotComplex(contrast1 = c(1/3, 1/3, 1/3), contrast2 = c(1, 0, 0), labels = c("GrandMean", "O1Only"))
 ```
 
-![Repeated Data Complex B](figures/Repeated-Data-ComplexB-1.png)
+![Confidence Intervals](figures/Repeated-Data-ComplexB-1.png)
 
 #### Significance Tests
 

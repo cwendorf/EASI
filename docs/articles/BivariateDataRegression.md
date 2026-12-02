@@ -82,7 +82,7 @@ This code will produce a graph of the confidence intervals for each of the regre
 (BivariateData) |> plotCoefficients()
 ```
 
-![Regression coefficient confidence intervals](figures/Bivariate-Data-CoefficientsA-1.png)
+![Confidence Intervals](figures/Bivariate-Data-CoefficientsA-1.png)
 
 The code defaults to 95% confidence intervals. This can be changed if desired.
 
@@ -96,7 +96,7 @@ For the graph, it is possible to plot just coefficients for the predictors (minu
 (BivariateData) |> plotCoefficients(conf.level = .99, line = 0, rope = c(-.5, .5), intercept = FALSE)
 ```
 
-![Regression coefficient confidence intervals with comparison line and region of practical equivalence](figures/Bivariate-Data-CoefficientsB-1.png)
+![Confidence Intervals](figures/Bivariate-Data-CoefficientsB-1.png)
 
 #### Significance Tests
 
@@ -132,7 +132,7 @@ This code produces a plot of the regression line (with confidence and prediction
 (BivariateData) |> plotLine(interval = "none")
 ```
 
-![Regression line](figures/Bivariate-Data-LineA-1.png)
+![Regression Line](figures/Bivariate-Data-LineA-1.png)
 
 This code adds a scatter of data points to the regression plot.
 
@@ -140,7 +140,7 @@ This code adds a scatter of data points to the regression plot.
 (BivariateData) |> plotLine(interval = "none", points = TRUE)
 ```
 
-![Regression line with data points](figures/Bivariate-Data-LineB-1.png)
+![Regression Line](figures/Bivariate-Data-LineB-1.png)
 
 #### Confidence and Prediction Intervals
 
@@ -156,7 +156,7 @@ This code plots the confidence interval associated with the regression line and 
 (BivariateData) |> plotLine(value = 8, interval = "confidence")
 ```
 
-![Regression line with confidence interval](figures/Bivariate-Data-ConfidenceA-1.png)
+![Confidence and Prediction Intervals](figures/Bivariate-Data-ConfidenceA-1.png)
 
 This code plots the prediction interval associated with the regression line and labels the interval for the specific value of the Predictor.
 
@@ -164,4 +164,4 @@ This code plots the prediction interval associated with the regression line and 
 (BivariateData) |> plotLine(value = 8, interval = "prediction")
 ```
 
-![Regression line with prediction interval](figures/Bivariate-Data-ConfidenceB-1.png)
+![Confidence and Prediction Intervals](figures/Bivariate-Data-ConfidenceB-1.png)
