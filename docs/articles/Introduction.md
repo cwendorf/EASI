@@ -5,11 +5,9 @@
 Estimation analyses involve describing data, estimating effects, testing hypotheses, and communicating results. `EASI` organizes these tasks into a consistent workflow that supports raw data and summary statistics. The function families share naming conventions and output layouts across these tasks.
 
 - [Overview](#overview)
-- [Scope of the Project](#scope-of-the-project)
 - [Data Structure](#data-structure)
 - [Function Names](#function-names)
 - [Function Calls](#function-calls)
-- [Resources](#resources)
 
 ------------------------------------------------------------------------
 

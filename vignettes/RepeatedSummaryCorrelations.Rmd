@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Repeated Summary Correlations
+
 This page examines a set of correlations among variables using summary statistics input.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable summaries and creates a summary table.
 
@@ -47,7 +56,7 @@ Outcome3 <- c(.385, .574, 1.000)
 RepeatedCorrs <- construct(Outcome1, Outcome2, Outcome3, class = "cor")
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code confirms the descriptive statistics from the summary tables.
 
@@ -56,11 +65,11 @@ This code confirms the descriptive statistics from the summary tables.
 (RepeatedCorrs) |> describeCorrelations()
 ```
 
-## Analyses of a Correlation
+### Analyses of a Correlation
 
 This section produces analyses of a single correlation.
 
-### Scatterlot and Confidence Ellipse
+#### Scatterlot and Confidence Ellipse
 
 This code provides a confidence ellipse for the bivariate relationship. Because there is no raw data, no data points are visible and the code defaults instead to an ellipse.
 
@@ -74,7 +83,7 @@ The ellipse can be altered for different confidence levels.
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotScatter(RepeatedCorrs, conf.level = .99)
 ```
 
-### Confidence Interval
+#### Confidence Interval
 
 This code will provide the confidence interval for the correlation.
 
@@ -100,7 +109,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotCorrelations(RepeatedCorrs, conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-### Significance Test
+#### Significance Test
 
 This code will produce a table of NHST for the correlation (against a value of zero).
 
@@ -108,11 +117,11 @@ This code will produce a table of NHST for the correlation (against a value of z
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> testCorrelations(RepeatedCorrs)
 ```
 
-## Analyses of Several Correlations
+### Analyses of Several Correlations
 
 This section analyzes the correlations among multiple variables.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code will provide the confidence intervals for the correlations.
 
@@ -138,7 +147,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedMoments) |> plotCorrelations(RepeatedCorrs, conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code will produce a table of NHST for the correlations (against a value of zero).
 

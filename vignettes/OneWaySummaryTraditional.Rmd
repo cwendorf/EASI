@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## OneWay Summary Traditional
+
 This page examines a single-factor between-subjects (one-way) design using summary statistics input, focusing on omnibus and pairwise analyses.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the group summaries and creates a single summary table.
 
@@ -38,7 +47,7 @@ Level3 <- c(N = 10, M = 12.000, SD = 2.449)
 OneWayMoments <- construct(Level1, Level2, Level3, class = "bsm")
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code confirms the descriptive statistics from the summary table.
 
@@ -46,11 +55,11 @@ This code confirms the descriptive statistics from the summary table.
 (OneWayMoments) |> describeMoments()
 ```
 
-## Analyses of the Omnibus Effect
+### Analyses of the Omnibus Effect
 
 The Analysis of Variance examines the overall differences among the means.
 
-### Source Table
+#### Source Table
 
 Display the source table.
 
@@ -58,7 +67,7 @@ Display the source table.
 (OneWayMoments) |> describeEffect()
 ```
 
-### Proportion of Variance Accounted for
+#### Proportion of Variance Accounted for
 
 Get an estimate of the proportion of variance account for by the factor (and the confidence interval for that estimate).
 
@@ -66,7 +75,7 @@ Get an estimate of the proportion of variance account for by the factor (and the
 (OneWayMoments) |> estimateEffect()
 ```
 
-### Significance Test
+#### Significance Test
 
 Test the overall differences for statistical significance.
 
@@ -74,11 +83,11 @@ Test the overall differences for statistical significance.
 (OneWayMoments) |> testEffect()
 ```
 
-## Analyses of Pairwise Comparisons
+### Analyses of Pairwise Comparisons
 
 The analyses for the pairwise comparisons do not assume homogeneity of variance and do not make adjustments for multiple comparisons (and are therefore effectively equivalent to a series of independent samples t tests).
 
-### Confidence Intervals
+#### Confidence Intervals
 
 Obtain interval estimates for the pairwise comparisons.
 
@@ -98,7 +107,7 @@ Provide a diffogram (plot of means and the confidence intervals for the pairwise
 (OneWayMoments) |> plotPairwiseDiffogram()
 ```
 
-### Significance Tests
+#### Significance Tests
 
 Test the pairwise comparisons for statistical significance.
 
@@ -106,7 +115,7 @@ Test the pairwise comparisons for statistical significance.
 (OneWayMoments) |> testPairwise()
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 Get the standardized effect sizes (and their confidence intervals) for the pairwise comparisons.
 
@@ -114,7 +123,7 @@ Get the standardized effect sizes (and their confidence intervals) for the pairw
 (OneWayMoments) |> standardizePairwise()
 ```
 
-## Analyses of Relational Intervals
+### Analyses of Relational Intervals
 
 Relational intervals are values (and boxes on a graph) that indicate whether two conditions are statistically significantly different. The analyses for the relational confidence intervals do assume homogeneity of variance but do not make adjustments for multiple comparisons.
 
@@ -130,11 +139,11 @@ Plot the intervals.
 (OneWayMoments) |> plotRelational()
 ```
 
-## Analyses of Post Hoc Comparisons
+### Analyses of Post Hoc Comparisons
 
 The analyses for the post hoc comparisons do assume homogeneity of variance and do make adjustments for multiple comparisons (based on Tukey HSD procedures).
 
-### Confidence Intervals
+#### Confidence Intervals
 
 Obtain interval estimates for the post hoc comparisons.
 
@@ -154,7 +163,7 @@ Provide a diffogram (plot of means and the confidence intervals for the post hoc
 (OneWayMoments) |> plotPosthocDiffogram()
 ```
 
-### Significance Tests
+#### Significance Tests
 
 Test the post hoc comparisons for statistical significance.
 
@@ -162,7 +171,7 @@ Test the post hoc comparisons for statistical significance.
 (OneWayMoments) |> testPosthoc()
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 Get the standardized effect sizes (and their confidence intervals) for the post hoc comparisons.
 

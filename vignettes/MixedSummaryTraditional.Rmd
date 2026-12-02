@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Mixed Summary Traditional
+
 This page examines a two-factor mixed design (one between-subjects and one within-subjects factor) using summary statistics input, focusing on omnibus and simple effects analyses.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable summaries and creates a summary table.
 
@@ -57,7 +66,7 @@ MixedCorrL2 <- construct(Outcome1, Outcome2, Outcome3, class = "cor")
 MixedCorr <- combine(L1 = MixedCorrL1, L2 = MixedCorrL2)
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code confirms the descriptive statistics from the summary tables.
 
@@ -73,11 +82,11 @@ Plot the means and confidence intervals for the design as a whole.
 legend("topleft", inset = .01, box.lty = 0, pch = 16, legend = c("Level1", "Level2"), col = c("darkred", "darkblue"))
 ```
 
-## Analyses of the Omnibus Effects
+### Analyses of the Omnibus Effects
 
 The omnibus analysis usually consists of an Analysis of Variance.
 
-### Source Table
+#### Source Table
 
 Get the source table associated with the main effects and the interaction.
 
@@ -85,7 +94,7 @@ Get the source table associated with the main effects and the interaction.
 (MixedMoments) |> describeFactorial(MixedCorr)
 ```
 
-### Proportion of Variance Accounted For
+#### Proportion of Variance Accounted For
 
 Get estimates of the proportion of variance accounted for by each effect (along with their confidence intervals).
 
@@ -93,7 +102,7 @@ Get estimates of the proportion of variance accounted for by each effect (along 
 (MixedMoments) |> estimateFactorial(MixedCorr)
 ```
 
-### Significance Tests
+#### Significance Tests
 
 Finally, test the various effects for statistical significance.
 
@@ -101,11 +110,11 @@ Finally, test the various effects for statistical significance.
 (MixedMoments) |> testFactorial(MixedCorr)
 ```
 
-## Analyses of the Simple Effects
+### Analyses of the Simple Effects
 
 As a follow-up to an Analysis of Variance, it is cusotmary to examine the simple effects (essentially a single-factor ANOVA separately across the levels of another factor).
 
-### Source Table
+#### Source Table
 
 Get the source tables separately for the simple effects.
 
@@ -113,7 +122,7 @@ Get the source tables separately for the simple effects.
 (MixedMoments) |> describeEffect(MixedCorr)
 ```
 
-### Proportion of Variance Accounted For
+#### Proportion of Variance Accounted For
 
 Get an estimate of the proportion of variance account for by the simple effect (and the confidence interval for that estimate).
 
@@ -121,7 +130,7 @@ Get an estimate of the proportion of variance account for by the simple effect (
 (MixedMoments) |> estimateEffect(MixedCorr)
 ```
 
-### Significance Tests
+#### Significance Tests
 
 Finally, test the simple effects for statistical significance.
 

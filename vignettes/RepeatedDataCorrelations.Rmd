@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Repeated Data Correlations
+
 This page examines a set of correlations among variables using raw data input.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable names and creates a viewable data frame.
 
@@ -38,7 +47,7 @@ Outcome3 <- c(9, 16, 11, 12, 15, 13, 9, 14, 11, 10)
 RepeatedData <- construct(Outcome1, Outcome2, Outcome3)
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code obtains the descriptive statistics for the data frame.
 
@@ -47,7 +56,7 @@ This code obtains the descriptive statistics for the data frame.
 (RepeatedData) |> describeCorrelations()
 ```
 
-## Analyses of a Correlation
+### Analyses of a Correlation
 
 This section produces analyses of a single correlation.
 
@@ -71,7 +80,7 @@ The ellipse can be altered for different confidence levels.
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter(ellipse = TRUE, conf.level = .99)
 ```
 
-### Confidence Interval
+#### Confidence Interval
 
 This code will provide the confidence interval for the correlation.
 
@@ -97,7 +106,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-### Significance Test
+#### Significance Test
 
 This code will produce a table of NHST for the correlation (against a value of zero).
 
@@ -105,11 +114,11 @@ This code will produce a table of NHST for the correlation (against a value of z
 (RepeatedData) |> focus(Outcome1, Outcome2) |> testCorrelations()
 ```
 
-## Analyses of Several Correlations
+### Analyses of Several Correlations
 
 This section analyzes the correlations among multiple variables.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code will provide the confidence intervals for the correlations.
 
@@ -135,7 +144,7 @@ Of course, it is possible to change from the default confidence level in the gra
 (RepeatedData) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code will produce a table of NHST for the correlations (against a value of zero).
 

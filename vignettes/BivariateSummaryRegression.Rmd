@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Bivariate Summary Regression
+
 This page examines bivariate regression models using summary statistics input.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable summaries and creates a summary table. Note that analyses assume that the second variable is the criterion and the first variable the predictors.
 
@@ -45,7 +54,7 @@ Criterion <- c(.533, 1.000)
 BivariateCorr <- construct(Predictor, Criterion, class = "cor")
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code confirms the descriptive statistics from the summary tables.
 
@@ -54,7 +63,7 @@ This code confirms the descriptive statistics from the summary tables.
 (BivariateCorr) |> describeCorrelations()
 ```
 
-## Analyses of Overall Model
+### Analyses of Overall Model
 
 This section produces analyses of the overall regression model.
 
@@ -64,7 +73,7 @@ This code will produce a source table associated with the regression model.
 (BivariateSummary) |> describeModel(BivariateCorr)
 ```
 
-### Confidence Interval
+#### Confidence Interval
 
 This code will produce the confidence interval for R Squared.
 
@@ -78,7 +87,7 @@ The code defaults to 90% confidence intervals. This can be changed if desired.
 (BivariateSummary) |> estimateModel(BivariateCorr, conf.level = .95)
 ```
 
-### Significance Test
+#### Significance Test
 
 This code will calculate NHST for the regression model.
 
@@ -86,11 +95,11 @@ This code will calculate NHST for the regression model.
 (BivariateSummary) |> testModel(BivariateCorr)
 ```
 
-## Analyses of the Regression Coefficients
+### Analyses of the Regression Coefficients
 
 This section analyses the regression coefficients obtained from the overall model.
 
-### Confidence Intervals 
+#### Confidence Intervals 
 
 This code will provide a table of confidence intervals for each of the regression coefficients.
 
@@ -116,7 +125,7 @@ For the graph, it is possible to plot just coefficients for the predictors (minu
 (BivariateSummary) |> plotCoefficients(BivariateCorr, conf.level = .99, line = 0, rope = c(-.5, .5), intercept = FALSE)
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code will produce a table of NHST separately for each of the regression coefficients. In this case, all the coefficients are tested against a value of zero.
 
@@ -124,7 +133,7 @@ This code will produce a table of NHST separately for each of the regression coe
 (BivariateSummary) |> testCoefficients(BivariateCorr)
 ```
 
-### Standardized Coefficient
+#### Standardized Coefficient
 
 This code will provide a table of confidence intervals for the standardized coefficient.
 
@@ -138,11 +147,11 @@ As in other places, the code defaults to a 95% confidence interval. This can be 
 (BivariateSummary) |> standardizeCoefficients(BivariateCorr, conf.level = .99)
 ```
 
-## Analyses of Regression Values
+### Analyses of Regression Values
 
 This section provides analyses of individual predicted values.
 
-### Regression Line
+#### Regression Line
 
 This code produces a plot of the regression line (with confidence and prediction intervals suppressed).
 
@@ -150,7 +159,7 @@ This code produces a plot of the regression line (with confidence and prediction
 (BivariateSummary) |> plotLine(BivariateCorr, interval = "none")
 ```
 
-### Confidence and Prediction Intervals
+#### Confidence and Prediction Intervals
 
 This code provides estimates confidence and prediction limits for a specific value of the Predictor (value=4).
 

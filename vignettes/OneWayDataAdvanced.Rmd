@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,9 +24,17 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## OneWay Data Advanced
+
 This page examines a single-factor between-subjects (one-way) design using raw data input, adding data, color, and plausibility curves to plots of comparisons and contrasts.
 
-## Data Management
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
+
+---
+
+### Data Management
 
 This code inputs the variable names and creates a viewable data frame.
 
@@ -36,7 +45,7 @@ Outcome <- c(6, 8, 6, 8, 10, 8, 10, 9, 8, 7, 7, 13, 11, 10, 13, 8, 11, 14, 12, 1
 OneWayData <- construct(Factor, Outcome)
 ```
 
-## Analyses of the Means
+### Analyses of the Means
 
 As shown elsewhere, the standard EASI plot includes just the confidence intervals for means plus their values. 
 
@@ -52,7 +61,7 @@ To enhance the plot to match other implementations of estimation statistics, it 
 (Outcome ~ Factor) |> addPlausible(col = c("darkred", "darkblue", "darkgoldenrod"))
 ```
 
-## Analyses of a Comparison
+### Analyses of a Comparison
 
 Select levels for a comparison and get a simple plot of the confidence intervals and values.
 
@@ -68,7 +77,7 @@ Get an enhanced plot that includes the data along with a plausibility curve just
 (Outcome ~ Factor) |> focus(Level1, Level2) |> addData(method="jitter", offset= c(-.15, .15), col = c("darkred", "darkblue"))
 ```
 
-## Analyses of a Mean Contrast
+### Analyses of a Mean Contrast
 
 Create a contrast and get a plot of the mean subsets and the contrast (along with their values).
 

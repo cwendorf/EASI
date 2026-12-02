@@ -36,7 +36,7 @@ This code obtains the descriptive statistics for the data frame.
 
 This section produces analyses of a single correlation.
 
-##### Scatterlot and Confidence Ellipse
+#### Scatterlot and Confidence Ellipse
 
 This code provides a scatterplot for the bivariate relationship.
 

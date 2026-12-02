@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Repeated Summary Contrasts
+
 This page examines a single-factor within-subjects (repeated measures) design using summary statistics input, focusing on comparisons and contrasts.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable summaries and creates a summary table.
 
@@ -47,7 +56,7 @@ Outcome3 <- c(.385, .574, 1.000)
 RepeatedCorrs <- construct(Outcome1, Outcome2, Outcome3, class = "cor")
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code confirms the descriptive statistics from the summary table and matrix.
 
@@ -56,11 +65,11 @@ This code confirms the descriptive statistics from the summary table and matrix.
 (RepeatedCorrs) |> describeCorrelations()
 ```
 
-## Analyses of the Means
+### Analyses of the Means
 
 This section produces analyses that are equivalent to one-sample analyses separately for each level of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code will provide a table of confidence intervals for each level of the factor.
 
@@ -86,7 +95,7 @@ For the graph, it is possible to add a comparison line to represent a population
 (RepeatedMoments) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code will produce a table of NHST separately for each level of the factor. In this case, all the means are tested against a value of zero.
 
@@ -100,7 +109,7 @@ Often, the default test value of zero is not meaningful or plausible. This too c
 (RepeatedMoments) |> testMeans(mu = 9)
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 This code will produce a table of standardized mean differences separately for each level of the factor. In this case, the mean is compared to zero to form the effect size.
 
@@ -114,11 +123,11 @@ Here too it is possible to alter the width of the confidence intervals and to es
 (RepeatedMoments) |> standardizeMeans(mu = 9, conf.level = .99)
 ```
 
-## Analyses of a Comparison
+### Analyses of a Comparison
 
 This section produces analyses involving comparisons of two levels of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code estimates the confidence interval of the difference.
 
@@ -168,7 +177,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotComparison(RepeatedCorrs, conf.level = .99, rope = c(-2, 2))
 ```
 
-### Significance Test
+#### Significance Test
 
 This code produces NHST for the identified comparison (using a default test value of zero).
 
@@ -182,7 +191,7 @@ If the default value of zero is not plausible, it too can be changed.
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> testDifference(RepeatedCorrs, mu = -2)
 ```
 
-### Standardized Effect Size
+#### Standardized Effect Size
 
 This code calculates a standardized mean difference for the comparison and its confidence interval.
 
@@ -196,11 +205,11 @@ The width of the confidence interval for the effect size can be altered if desir
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> standardizeDifference(RepeatedCorrs, conf.level = .99)
 ```
 
-## Analyses of a Contrast
+### Analyses of a Contrast
 
 This section produces analyses involving multiple levels of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code produces a confidence interval for a specified contrast.
 
@@ -250,7 +259,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (RepeatedMoments) |> plotSubsets(RepeatedCorrs, contrast = c(-1, .5, .5), labels = c("Outcome1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
-### Significance Test
+#### Significance Test
 
 This code produces a NHST for the identified contrast. It tests the contrast against a value of zero by default.
 
@@ -264,7 +273,7 @@ If desired, the contrast can be tested against other values.
 (RepeatedMoments) |> testContrast(RepeatedCorrs, contrast = c(-1, .5, .5), mu = 4)
 ```
 
-### Standardized Effect Size
+#### Standardized Effect Size
 
 This code calculates a standardized contrast and its confidence interval.
 
@@ -278,11 +287,11 @@ The width of the confidence interval for the effect size can be altered if desir
 (RepeatedMoments) |> standardizeContrast(RepeatedCorrs, contrast = c(-1, .5, .5), conf.level = .99)
 ```
 
-## Analyses of a Complex Contrast
+### Analyses of a Complex Contrast
 
 This section examines a complex contrast among multiple means.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 Create a single contrast to compare the first variable to the grand mean (which requires some arithmetic). Then esimate and plot the contrast.
 
@@ -298,7 +307,7 @@ Rather than setting just one contrast, set two contrasts: one for the Grand Mean
 (RepeatedMoments) |> plotComplex(RepeatedCorrs, contrast1 = c(1/3, 1/3, 1/3), contrast2 = c(1, 0, 0), labels = c("GrandMean", "O1Only"))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 The two versions of the contrast can be tested for statistical significance.
 

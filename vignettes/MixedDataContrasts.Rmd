@@ -13,6 +13,7 @@ vignette: >
 
 ```{r, include=FALSE}
 knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
 ```
 
 ```{r, include=FALSE}
@@ -23,11 +24,19 @@ if (!require(EASI)) {
 library(EASI)
 ```
 
+## Mixed Data Contrasts
+
 This page examines a two-factor mixed design (one between-subjects and one within-subjects factor) using raw data input, focusing on comparisons and contrasts.
 
-## Preliminary Tasks
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
 
-### Data Entry
+---
+
+### Preliminary Tasks
+
+#### Data Entry
 
 This code inputs the variable names and creates a viewable data frame.
 
@@ -40,7 +49,7 @@ Outcome3 <- c(9, 16, 11, 12, 15, 13, 9, 14, 11, 10, 8, 6, 8, 11, 5, 7, 9, 3, 6, 
 MixedData <- construct(Factor, Outcome1, Outcome2, Outcome3)
 ```
 
-### Summary Statistics
+#### Summary Statistics
 
 This code obtains the descriptive statistics as separate tables, each corresponding to a simple effect.
 
@@ -58,11 +67,11 @@ These statistics can also be obtained using fewer function calls and then retain
 (MixedData) |> focus(Outcome1, Outcome2, Outcome3) |> describeCorrelations(by = Factor) |> retain(MixedCorr)
 ```
 
-## Analyses of the Means
+### Analyses of the Means
 
 This section produces analyses that are equivalent to one-sample analyses separately for each level of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code will provide tables of confidence intervals for each level of the factor.
 
@@ -88,7 +97,7 @@ For the graph, it is possible to add a comparison line to represent a population
 (MixedMoments) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code will produce a table of NHST separately for each level of the factor. In this case, all the means are tested against a value of zero.
 
@@ -102,7 +111,7 @@ Often, the default test value of zero is not meaningful or plausible. This too c
 (MixedMoments) |> testMeans(mu = 9)
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 This code will produce a table of standardized mean differences separately for each level of the factor. In this case, the mean is compared to zero to form the effect size.
 
@@ -116,11 +125,11 @@ Here too it is possible to alter the width of the confidence intervals and to es
 (MixedMoments) |> standardizeMeans(mu = 9, conf.level = .99)
 ```
 
-## Analyses of a Comparison
+### Analyses of a Comparison
 
 This section produces analyses involving comparisons of two levels of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code identifies the two levels for comparison and estimates the confidence interval of the difference.
 
@@ -170,7 +179,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (MixedMoments) |> focus(Outcome1, Outcome2) |> plotComparison(MixedCorr, conf.level = .99, rope = c(-2, 2))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code produces NHST for the identified comparison (using a default test value of zero).
 
@@ -184,7 +193,7 @@ If the default value of zero is not plausible, it too can be changed.
 (MixedMoments) |> focus(Outcome1, Outcome2) |> testDifference(MixedCorr, mu = -2)
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 This code calculates a standardized mean difference for the comparison and its confidence interval.
 
@@ -198,11 +207,11 @@ The width of the confidence interval for the effect size can be altered if desir
 (MixedMoments) |> focus(Outcome1, Outcome2) |> standardizeDifference(MixedCorr, conf.level = .99)
 ```
 
-## Analyses of a Contrast
+### Analyses of a Contrast
 
 This section produces analyses involving multiple levels of a factor.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 This code produces a confidence interval for a specified contrast.
 
@@ -252,7 +261,7 @@ Once again, the confidence levels can be changed away from the default and a reg
 (MixedMoments) |> plotSubsets(MixedCorr, contrast = c(-1, .5, .5), labels = c("Outcome1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
-### Significance Tests
+#### Significance Tests
 
 This code produces a NHST for the identified contrast. It tests the contrast against a value of zero  default.
 
@@ -266,7 +275,7 @@ If desired, the contrast can be tested against other values.
 (MixedMoments) |> testContrast(MixedCorr, contrast = c(-1, .5, .5), mu = 4)
 ```
 
-### Standardized Effect Sizes
+#### Standardized Effect Sizes
 
 This code calculates a standardized contrast and its confidence interval.
 
@@ -280,11 +289,11 @@ The width of the confidence interval for the effect size can be altered if desir
 (MixedMoments) |> standardizeContrast(MixedCorr, contrast = c(-1, .5, .5), conf.level = .99)
 ```
 
-## Analyses of 2x2 Interaction Comparisons
+### Analyses of 2x2 Interaction Comparisons
 
 This section produces analyses involving an interaction among multiple factors.
 
-### Confidence Intervals
+#### Confidence Intervals
 
 Identify a 2 x 2 interaction of interest (in this case, two levels of Outcome and the existing two levels of the Factor). Estimate and plot the interaction contrast (which includes the comparisons within each simple effect).
 
@@ -293,7 +302,7 @@ Identify a 2 x 2 interaction of interest (in this case, two levels of Outcome an
 (MixedMoments) |> focus(Outcome1, Outcome2) |> plotInteraction(MixedCorr)
 ```
 
-### Significance Tests
+#### Significance Tests
 
 Test the interaction contrast (which includes the comparisons within each simple effect) for statistical significance.
 
