@@ -2,11 +2,17 @@
 title: "OneWay Summary Contrasts"
 description: >
   This page examines a single-factor between-subjects (one-way) design using summary statistics input, focusing on comparisons and contrasts.
-output: rmarkdown::html_vignette
+output:
+  github_document:
+    preserve_yaml: FALSE
+vignette: >
+  %\VignetteIndexEntry{OneWay Summary Contrasts}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
-knitr::opts_chunk$set(fig.width = 7, fig.height = 7, comment = NA)
+knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
 ```
 
 ```{r, include=FALSE}

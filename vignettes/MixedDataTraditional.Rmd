@@ -2,11 +2,17 @@
 title: "Mixed Data Traditional"
 description: >
   This page examines a two-factor mixed design (one between-subjects and one within-subjects factor) using raw data input, focusing on omnibus and simple effects analyses.
-output: rmarkdown::html_vignette
+output:
+  github_document:
+    preserve_yaml: FALSE
+vignette: >
+  %\VignetteIndexEntry{Mixed Data Traditional}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
 ---
 
 ```{r, include=FALSE}
-knitr::opts_chunk$set(fig.width = 7, fig.height = 7, comment = NA)
+knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
 ```
 
 ```{r, include=FALSE}
