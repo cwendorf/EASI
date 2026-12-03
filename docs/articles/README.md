@@ -5,6 +5,8 @@
 This section contains articles for `EASI`. They demonstrate estimation-based analyses for one-way, repeated-measures, factorial, and mixed designs, as well as correlations and regression.
 
 - [General Background](#general-background)
+- [Independent Groups Analyses](#independent-groups-analyses)
+- [Paired Samples Analyses](#paired-samples-analyses)
 - [OneWay (Between-Subjects) Analyses](#oneway-between-subjects-analyses)
 - [Repeated Measures (Within-Subjects) Analyses](#repeated-measures-within-subjects-analyses)
 - [Factorial (Between-Subjects) Analyses](#factorial-between-subjects-analyses)
@@ -19,6 +21,30 @@ These articles are useful to become acquainted with the `EASI` ecosystem.
 
 - [Preparation Guide](./PreparationGuide.md): Introduces the purpose, scope, and data structure needed for the package.
 - [Analysis Guide](./AnalysisGuide.md): Explains the general function grammar, analysis workflow, and calling conventions.
+
+### Independent Groups Analyses
+
+These articles analyzes a two-group between-subjects (independent groups) design.
+
+Using raw data input:
+
+- [Independent Data Difference](./IndependentDataDifference.md): Examines the means and their difference.
+
+Using summary statistics input:
+
+- [Independent Summary Difference](./IndependentSummaryDifference.md): Examines the means and their difference.
+
+### Paired Samples Analyses
+
+These articles analyze a within-subjects design for two time points (paired samples).
+
+Using raw data input:
+
+- [Paired Data Difference](./PairedDataDifference.md): Examines the means and their difference.
+
+Using summary statistics input:
+
+- [Paired Summary Difference](./PairedSummaryDifference.md): Examines the means and their difference.
 
 ### OneWay (Between-Subjects) Analyses
 
