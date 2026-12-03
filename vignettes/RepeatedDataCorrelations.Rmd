@@ -64,19 +64,19 @@ This section produces analyses of a single correlation.
 
 This code provides a scatterplot for the bivariate relationship.
 
-```{r, Correlation-Data-ScatterA, fig.alt="Scatterlot and Confidence Ellipse"}
+```{r, Correlation-Data-ScatterA}
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter()
 ```
 
 This code provides a scatterplot along with a 95% confidence ellipse for the data.
 
-```{r, Correlations-Data-ScatterB, fig.alt="Scatterlot and Confidence Ellipse"}
+```{r, Correlations-Data-ScatterB}
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter(ellipse = TRUE)
 ```
 
 The ellipse can be altered for different confidence levels.
 
-```{r, Correlations-Data-ScatterC, fig.alt="Scatterlot and Confidence Ellipse"}
+```{r, Correlations-Data-ScatterC}
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotScatter(ellipse = TRUE, conf.level = .99)
 ```
 
@@ -90,7 +90,7 @@ This code will provide the confidence interval for the correlation.
 
 This code will produce a graph of the confidence interval for the correlation.
 
-```{r, Correlations-Data-IntervalsA, fig.alt="Confidence Interval"}
+```{r, Correlations-Data-IntervalsA}
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotCorrelations()
 ```
 
@@ -102,7 +102,7 @@ The code defaults to 95% confidence intervals. This can be changed if desired.
 
 Of course, it is possible to change from the default confidence level in the graph. It is also possible to add a comparison value and a region of practical equivalence.
 
-```{r, Correlations-Data-IntervalsB, fig.alt="Confidence Interval"}
+```{r, Correlations-Data-IntervalsB}
 (RepeatedData) |> focus(Outcome1, Outcome2) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 
@@ -128,7 +128,7 @@ This code will provide the confidence intervals for the correlations.
 
 This code will produce a graph of the confidence intervals for the correlations.
 
-```{r, Correlations-Data-IntervalsC, fig.alt="Confidence Intervals"}
+```{r, Correlations-Data-IntervalsC}
 (RepeatedData) |> plotCorrelations()
 ```
 
@@ -140,7 +140,7 @@ The code defaults to 95% confidence intervals. This can be changed if desired.
 
 Of course, it is possible to change from the default confidence level in the graph. It is also possible to add a comparison value and a region of practical equivalence.
 
-```{r, Correlations-Data-IntervalsD, fig.alt="Confidence Intervals"}
+```{r, Correlations-Data-IntervalsD}
 (RepeatedData) |> plotCorrelations(conf.level = .99, line = 0, rope = c(-.2, .2))
 ```
 

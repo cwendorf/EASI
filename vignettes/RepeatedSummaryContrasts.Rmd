@@ -79,7 +79,7 @@ This code will provide a table of confidence intervals for each level of the fac
 
 This code will produce a graph of the confidence intervals for each level of the factor.
 
-```{r, Repeated-MeansA, fig.alt="Confidence Intervals"}
+```{r, Repeated-MeansA}
 (RepeatedMoments) |> plotMeans()
 ```
 
@@ -91,7 +91,7 @@ The code defaults to 95% confidence intervals. This can be changed if desired.
 
 For the graph, it is possible to add a comparison line to represent a population (or test) value and a region of practical equivalence in addition to changing the confidence level.
 
-```{r, Repeated-MeansB, fig.alt="Confidence Intervals"}
+```{r, Repeated-MeansB}
 (RepeatedMoments) |> plotMeans(conf.level = .99, line = 9, rope = c(8, 10))
 ```
 
@@ -137,7 +137,7 @@ This code estimates the confidence interval of the difference.
 
 This code obtains and plots the confidence intervals for the mean difference in the identified comparison.
 
-```{r, Repeated-DifferenceA, fig.alt="Confidence Intervals"}
+```{r, Repeated-DifferenceA}
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotDifference(RepeatedCorrs)
 ```
 
@@ -149,7 +149,7 @@ Of course, you can change the confidence level from the default 95% if desired.
 
 Once again, the confidence levels can be changed away from the default and a comparison line to represent a population (or test) value and a region of practical equivalence can be added to the graph.
 
-```{r, Repeated-DifferenceB, fig.alt="Confidence Intervals"}
+```{r, Repeated-DifferenceB}
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotDifference(RepeatedCorrs, conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
@@ -161,7 +161,7 @@ If you wish, you can get the confidence intervals for the means and the mean dif
 
 This code produces a difference plot using the confidence intervals for the means and the mean difference.
 
-```{r, Repeated-ComparisonA, fig.alt="Confidence Intervals"}
+```{r, Repeated-ComparisonA}
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotComparison(RepeatedCorrs)
 ```
 
@@ -173,7 +173,7 @@ Of course, you can change the confidence level from the default 95% if desired.
 
 Once again, the confidence levels can be changed away from the default and a region of practical equivalence can be added to the graph.
 
-```{r, Repeated-ComparisonB, fig.alt="Confidence Intervals"}
+```{r, Repeated-ComparisonB}
 (RepeatedMoments) |> focus(Outcome1, Outcome2) |> plotComparison(RepeatedCorrs, conf.level = .99, rope = c(-2, 2))
 ```
 
@@ -219,7 +219,7 @@ This code produces a confidence interval for a specified contrast.
 
 This code obtains and plots the confidence intervals for the mean difference in the identified contrast.
 
-```{r, Repeated-ContrastA, fig.alt="Confidence Intervals"}
+```{r, Repeated-ContrastA}
 (RepeatedMoments) |> plotContrast(RepeatedCorrs, contrast = c(-1, .5, .5))
 ```
 
@@ -231,7 +231,7 @@ As in all other cases, the default value of the confidence interval can be chang
 
 The width of the confidence interval for the contrast can be altered and a comparison line to represent a population (or test) value and a region of practical equivalence can be added to the graph.
 
-```{r, Repeated-ContrastB, fig.alt="Confidence Intervals"}
+```{r, Repeated-ContrastB}
 (RepeatedMoments) |> plotContrast(RepeatedCorrs, contrast = c(-1, .5, .5), conf.level = .99, line = 0, rope = c(-2, 2))
 ```
 
@@ -243,7 +243,7 @@ If you wish, you can get the confidence intervals for the mean subsets and the m
 
 This code produces a difference plot using the confidence intervals for the mean subsets and the mean contrast.
 
-```{r, Repeated-SubsetsA, fig.alt="Confidence Intervals"}
+```{r, Repeated-SubsetsA}
 (RepeatedMoments) |> plotSubsets(RepeatedCorrs, contrast = c(-1, .5, .5))
 ```
 
@@ -255,7 +255,7 @@ Of course, you can change the confidence level from the default 95% if desired.
 
 Once again, the confidence levels can be changed away from the default and a region of practical equivalence can be added to the graph.
 
-```{r, Repeated-SubsetsB, fig.alt="Confidence Intervals"}
+```{r, Repeated-SubsetsB}
 (RepeatedMoments) |> plotSubsets(RepeatedCorrs, contrast = c(-1, .5, .5), labels = c("Outcome1", "Others"), conf.level = .99, rope = c(-2, 2))
 ```
 
@@ -295,14 +295,14 @@ This section examines a complex contrast among multiple means.
 
 Create a single contrast to compare the first variable to the grand mean (which requires some arithmetic). Then esimate and plot the contrast.
 
-```{r, Repeated-Summary-ComplexA, fig.alt="Confidence Intervals"}
+```{r, Repeated-Summary-ComplexA}
 (RepeatedMoments) |> estimateContrast(RepeatedCorrs, contrast = c(2/3, -1/3, -1/3))
 (RepeatedMoments) |> plotContrast(RepeatedCorrs, contrast = c(2/3, -1/3, -1/3))
 ```
 
 Rather than setting just one contrast, set two contrasts: one for the Grand Mean and one for Level 1. Estimate and plot the confidence intervals for each contrast and the difference between contrasts.
 
-```{r, Repeated-Summary-ComplexB, fig.alt="Confidence Intervals"}
+```{r, Repeated-Summary-ComplexB}
 (RepeatedMoments) |> estimateComplex(RepeatedCorrs, contrast1 = c(1/3, 1/3, 1/3), contrast2 = c(1, 0, 0), labels = c("GrandMean", "O1Only"))
 (RepeatedMoments) |> plotComplex(RepeatedCorrs, contrast1 = c(1/3, 1/3, 1/3), contrast2 = c(1, 0, 0), labels = c("GrandMean", "O1Only"))
 ```

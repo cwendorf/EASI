@@ -1,8 +1,10 @@
-# [`EASI`](https://github.com/cwendorf/EASI/)
+# [`EASI`](https://cwendorf.github.io/EASI)
 
 ## OneWay Summary Advanced
 
-This page examines a single-factor between-subjects (one-way) design using raw data input, adding color and plausibility curves to plots of comparisons and contrasts.
+This page examines a single-factor between-subjects (one-way) design
+using raw data input, adding color and plausibility curves to plots of
+comparisons and contrasts.
 
 - [Data Management](#data-management)
 - [Analyses of the Means](#analyses-of-the-means)
@@ -15,7 +17,7 @@ This page examines a single-factor between-subjects (one-way) design using raw d
 
 This code inputs the variable names and creates a viewable data frame.
 
-```r
+``` r
 Level1 <- c(N = 10, M = 8.000, SD = 1.414)
 Level2 <- c(N = 10, M = 11.000, SD = 2.211)
 Level3 <- c(N = 10, M = 12.000, SD = 2.449)
@@ -24,57 +26,64 @@ OneWayMoments <- construct(Level1, Level2, Level3, class = "bsm")
 
 ### Analyses of the Means
 
-As shown elsewhere, the standard EASI plot includes just the confidence intervals for means plus their values. 
+As shown elsewhere, the standard EASI plot includes just the confidence
+intervals for means plus their values.
 
-```r
+``` r
 (OneWayMoments) |> plotMeans()
 ```
 
-![Analyses of the Means](figures/OneWay-Summary-MeansC-1.png)
+![](figures/OneWay-Summary-MeansC-1.png)<!-- -->
 
-To enhance the plot to match other implementations of estimation statistics, it can be have plausibility curves added, have colors modified, and have the values suppresed.
+To enhance the plot to match other implementations of estimation
+statistics, it can be have plausibility curves added, have colors
+modified, and have the values suppresed.
 
-```r
+``` r
 (OneWayMoments) |> plotMeans(main = "Confidence Intervals and Plausibility Curves", values = FALSE, line = 9, col = c("darkred", "darkblue", "darkgoldenrod"))
 (OneWayMoments) |> addPlausible(col = c("darkred", "darkblue", "darkgoldenrod"))
 ```
 
-![Analyses of the Means](figures/OneWay-Summary-MeansD-1.png)
+![](figures/OneWay-Summary-MeansD-1.png)<!-- -->
 
 ### Analyses of a Comparison
 
-Select levels for a comparison and get a simple plot of the confidence intervals and values.
+Select levels for a comparison and get a simple plot of the confidence
+intervals and values.
 
-```r
+``` r
 (OneWayMoments) |> focus(Level1, Level2) |> plotComparison()
 ```
 
-![Analyses of a Comparison](figures/OneWay-Summary-ComparisonC-1.png)
+![](figures/OneWay-Summary-ComparisonC-1.png)<!-- -->
 
-Get an enhanced plot that includes a plausibility curve just for the comparison.
+Get an enhanced plot that includes a plausibility curve just for the
+comparison.
 
-```r
+``` r
 (OneWayMoments) |> focus(Level1, Level2) |> plotComparison(main = "Confidence Intervals and a Plausibility Curve", values = FALSE, ylim = c(0, 20))
 (OneWayMoments) |> focus(Level1, Level2) |> addPlausible(col = c("white", "white", "darkgoldenrod"))
 ```
 
-![Analyses of a Comparison](figures/OneWay-Summary-ComparisonD-1.png)
+![](figures/OneWay-Summary-ComparisonD-1.png)<!-- -->
 
 ### Analyses of a Mean Contrast
 
-Create a contrast and get a plot of the mean subsets and the contrast (along with their values).
+Create a contrast and get a plot of the mean subsets and the contrast
+(along with their values).
 
-```r
+``` r
 (OneWayMoments) |> plotSubsets(contrast = c(-1, .5, .5), labels = c("Level1", "Others"))
 ```
 
-![Analyses of a Mean Contrast](figures/OneWay-Summary-SubsetsC-1.png)
+![](figures/OneWay-Summary-SubsetsC-1.png)<!-- -->
 
-Create an enhanced plot of the mean subsets, adding a plausibility curve to the subsets and the contrast.
+Create an enhanced plot of the mean subsets, adding a plausibility curve
+to the subsets and the contrast.
 
-```r
+``` r
 (OneWayMoments) |> plotSubsets(contrast = c(-1, .5, .5), main = "Confidence Intervals with Plausibility Curves", labels = c("Level1", "Others"), ylim = c(0, 20), values = FALSE, col = c("blue", "forestgreen", "black"))
 (OneWayMoments) |> addPlausible(contrast = c(-1, .5, .5), type = c("right", "right", "right"), col = c("black", "black", "black"))
 ```
 
-![Analyses of a Mean Contrast](figures/OneWay-Summary-SubsetsD-1.png)
+![](figures/OneWay-Summary-SubsetsD-1.png)<!-- -->
