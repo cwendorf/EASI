@@ -67,7 +67,6 @@ plotPlausible.default <- function(x, contrast = NULL, ...) {
 
 plotPlausible.wsm <- function(x, corrs = NULL, contrast = NULL, conf.level = .95, ...) {
   howmany <- nrow(estimateMeans(x))
-  print(howmany)
   if (!is.null(contrast)) {
     z <- estimateMeansSubsets(x, corrs = corrs, contrast = contrast, conf.level = conf.level)
     .plausible.comp(z, ...)
