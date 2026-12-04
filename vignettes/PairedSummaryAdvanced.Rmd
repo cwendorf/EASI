@@ -1,0 +1,83 @@
+---
+title: "Paired Summary Advanced"
+description: >
+  This page examines a single-factor within-subjects (Paired measures) design using summary statistics input, adding color and plausibility curves to plots of comparisons.
+output:
+  github_document:
+    preserve_yaml: FALSE
+vignette: >
+  %\VignetteIndexEntry{Paired Summary Advanced}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
+```
+
+```{r, include=FALSE}
+if (!require(EASI)) {
+  if (!require(remotes)) install.packages("remotes")
+  remotes::install_github("cwendorf/EASI")
+}
+library(EASI)
+```
+
+## Paired Summary Advanced
+
+This page analyzes a within-subjects design for two time points (paired samples) using summary statistics input. adding color and plausibility curves to plots of comparisons.
+
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
+
+---
+
+### Preliminary Tasks
+
+This code inputs the variable summaries and creates a summary table.
+
+```{r}
+Outcome1 <- c(N = 10, M = 8.000, SD = 1.414)
+Outcome2 <- c(N = 10, M = 11.000, SD = 2.211)
+PairedMoments <- construct(Outcome1, Outcome2, class = "wsm")
+```
+
+This code creates a correlation matrix.
+
+```{r}
+Outcome1 <- c(1.000, .533)
+Outcome2 <- c(.533, 1.000)
+PairedCorrs <- construct(Outcome1, Outcome2, class = "cor")
+```
+
+### Analyses of the Means
+
+As shown elsewhere, the standard EASI plot includes just the confidence intervals for means plus their values.
+
+```{r, Paired-Summary-MeansC}
+(PairedMoments) |> plotMeans()
+```
+
+To enhance the plot to match other implementations of estimation statistics, it can have plausibility curves added, have colors modified, and have the values suppressed.
+
+```{r, Paired-Summary-MeansD}
+(PairedMoments) |> plotMeans(main = "Confidence Intervals and Plausibility Curves", values = FALSE, line = 9, col = "darkblue")
+(PairedMoments) |> addPlausible(PairedCorrs, col = "darkblue")
+```
+
+### Analyses of the Comparison
+
+Get a simple plot of the confidence intervals and values for the comparison.
+
+```{r, Paired-Summary-ComparisonC}
+(PairedMoments) |> plotComparison(PairedCorrs)
+```
+
+Get an enhanced plot that includes a plausibility curve just for the comparison.
+
+```{r, Paired-Summary-ComparisonD}
+(PairedMoments) |> plotComparison(PairedCorrs, main = "Confidence Intervals and a Plausibility Curve", ylim = c(0, 20), values = FALSE)
+(PairedMoments) |> addPlausible(PairedCorrs, type = c("none", "none", "right"), col = c("white", "white", "darkgoldenrod"))
+```

@@ -34,7 +34,7 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 
 ---
 
-### Data Management
+### Preliminary Tasks
 
 This code inputs the variable names and creates a viewable data frame.
 
@@ -53,7 +53,7 @@ As shown elsewhere, the standard EASI plot includes just the confidence interval
 (Outcome ~ Factor) |> plotMeans()
 ```
 
-To enhance the plot to match other implementations of estimation statistics, it can be layered with data plots, have plausibility curves added, have colors modified, and have the values suppresed.
+To enhance the plot to match other implementations of estimation statistics, it can be layered with data plots, have plausibility curves added, have colors modified, and have the values suppressed.
 
 ```{r, OneWay-Data-MeansD}
 (Outcome ~ Factor) |> plotData(main = "Data, Confidence Intervals, and Plausibility Curves", method = "swarm", offset = -.15, col = c("darkred", "darkblue", "darkgoldenrod"))

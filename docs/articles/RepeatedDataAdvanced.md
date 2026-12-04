@@ -6,14 +6,14 @@ This page examines a single-factor within-subjects (repeated measures)
 design using raw data input, adding data, color, and plausibility curves
 to plots of comparisons and contrasts.
 
-- [Data Management](#data-management)
+- [Preliminary Tasks](#preliminary-tasks)
 - [Analyses of the Means](#analyses-of-the-means)
 - [Analyses of a Comparison](#analyses-of-a-comparison)
 - [Analyses of a Mean Contrast](#analyses-of-a-mean-contrast)
 
 ------------------------------------------------------------------------
 
-### Data Management
+### Preliminary Tasks
 
 This code inputs the variable names and creates a viewable data frame.
 
@@ -37,7 +37,7 @@ intervals for means plus their values.
 
 To enhance the plot to match other implementations of estimation
 statistics, it can be layered with data plots, have plausibility curves
-added, have colors modified, and have the values suppresed.
+added, have colors modified, and have the values suppressed.
 
 ``` r
 (RepeatedData) |> plotData(main = "Data, Confidence Intervals, and Plausibility Curves", method = "swarm", offset = -.15, col = "darkblue")

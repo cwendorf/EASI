@@ -1,0 +1,77 @@
+---
+title: "Paired Data Advanced"
+description: >
+  This page examines a single-factor within-subjects (Paired measures) design using raw data input, adding data, color, and plausibility curves to plots of comparisons.
+output:
+  github_document:
+    preserve_yaml: FALSE
+vignette: >
+  %\VignetteIndexEntry{Paired Data Advanced}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
+```
+
+```{r, include=FALSE}
+if (!require(EASI)) {
+  if (!require(remotes)) install.packages("remotes")
+  remotes::install_github("cwendorf/EASI")
+}
+library(EASI)
+```
+
+## Paired Data Advanced
+
+This page analyzes a within-subjects design for two time points (paired samples) using raw data input, adding data, color, and plausibility curves to plots of comparisons.
+
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
+
+---
+
+### Preliminary Tasks
+
+This code inputs the variable names and creates a viewable data frame.
+
+```{r}
+Outcome1 <- c(6, 8, 6, 8, 10, 8, 10, 9, 8, 7)
+Outcome2 <- c(7, 13, 11, 10, 13, 8, 11, 14, 12, 11)
+PairedData <- construct(Outcome1, Outcome2)
+```
+
+### Analyses of the Means
+
+As shown elsewhere, the standard EASI plot includes just the confidence intervals for means plus their values.
+
+```{r, Paired-Data-MeansC}
+(PairedData) |> plotMeans()
+```
+
+To enhance the plot to match other implementations of estimation statistics, it can be layered with data plots, have plausibility curves added, have colors modified, and have the values suppressed.
+
+```{r, Paired-Data-MeansD}
+(PairedData) |> plotData(main = "Data, Confidence Intervals, and Plausibility Curves", method = "swarm", offset = -.15, col = "darkblue")
+(PairedData) |> addMeans(values = FALSE, line = 9, col = "darkblue")
+(PairedData) |> addPlausible(col = "darkblue")
+```
+
+### Analyses of the Comparison
+
+Get a simple plot of the confidence intervals and values for the comparison.
+
+```{r, Paired-Data-ComparisonC}
+(PairedData) |> plotComparison()
+```
+
+Get an enhanced plot that includes the data along with a plausibility curve just for the comparison. Here the data points for the same individual are connected.
+
+```{r, Paired-Data-ComparisonD}
+(PairedData) |> plotComparison(main = "Data, Confidence Intervals, and a Plausibility Curve", ylim = c(0, 20), values = FALSE)
+(PairedData) |> addPlausible(type = c("none", "none", "right"), col = c("white", "white", "darkgoldenrod"))
+(PairedData) |> addData(connect=TRUE, offset=c(.15, -.15), col = "darkblue")
+```

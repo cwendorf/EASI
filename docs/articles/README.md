@@ -2,7 +2,7 @@
 
 ## Articles
 
-This section contains articles for `EASI`. They demonstrate estimation-based analyses for one-way, repeated-measures, factorial, and mixed designs, as well as correlations and regression.
+This section contains articles for `EASI`. They demonstrate estimation-based analyses across multiple research designs.
 
 - [General Background](#general-background)
 - [Independent Groups Analyses](#independent-groups-analyses)
@@ -28,11 +28,14 @@ These articles analyzes a two-group between-subjects (independent groups) design
 
 Using raw data input:
 
+- [Independent Data Exploration](./IndependentDataExploration.md): Explores the data and its distributions.
 - [Independent Data Difference](./IndependentDataDifference.md): Examines the means and their difference.
+- [Independent Data Advanced](./IndependentDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [Independent Summary Difference](./IndependentSummaryDifference.md): Examines the means and their difference.
+- [Independent Summary Advanced](./IndependentSummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
 
 ### Paired Samples Analyses
 
@@ -40,11 +43,14 @@ These articles analyze a within-subjects design for two time points (paired samp
 
 Using raw data input:
 
+- [Paired Data Exploration](./PairedDataExploration.md): Explores the data and its distributions.
 - [Paired Data Difference](./PairedDataDifference.md): Examines the means and their difference.
+- [Paired Data Advanced](./PairedDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [Paired Summary Difference](./PairedSummaryDifference.md): Examines the means and their difference.
+- [Paired Summary Advanced](./PairedSummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
 
 ### OneWay (Between-Subjects) Analyses
 
@@ -52,7 +58,6 @@ These articles examine a single-factor between-subjects (one-way) design.
 
 Using raw data input:
 
-- [OneWay Data Exploration](./OneWayDataExploration.md): Explores the data and its distributions.
 - [OneWay Data Traditional](./OneWayDataTraditional.md): Examines omnibus and pairwise analyses.
 - [OneWay Data Contrasts](./OneWayDataContrasts.md): Examines comparisons and contrasts.
 - [OneWay Data Advanced](./OneWayDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
@@ -69,7 +74,6 @@ These articles examine a single-factor within-subjects (repeated-measures) desig
 
 Using raw data input:
 
-- [Repeated Data Exploration](./RepeatedDataExploration.md): Explores the data and its distributions.
 - [Repeated Data Traditional](./RepeatedDataTraditional.md): Examines omnibus and pairwise analyses.
 - [Repeated Data Contrasts](./RepeatedDataContrasts.md): Examines comparisons and contrasts.
 - [Repeated Data Advanced](./RepeatedDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
@@ -114,8 +118,10 @@ Using raw data input:
 
 - [Repeated Data Correlations](./RepeatedDataCorrelations.md): Examines correlations among variables.
 - [Bivariate Data Regression](./BivariateDataRegression.md): Examines bivariate regression models.
+- [Multiple Data Regression](./MultipleDataRegression.md): Examines multiple regression models.
 
 Using summary statistics input:
 
 - [Repeated Summary Correlations](./RepeatedSummaryCorrelations.md): Examines correlations among variables.
 - [Bivariate Summary Regression](./BivariateSummaryRegression.md): Examines bivariate regression models.
+- [Multiple Summary Regression](./MultipleSummaryRegression.md): Examines multiple regression models.

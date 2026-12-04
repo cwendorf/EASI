@@ -39,6 +39,7 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 #### Data Entry
 
 This code inputs the variable summaries and creates a summary table.
+
 ```{r}
 Outcome1 <- c(N = 10, M = 8.000, SD = 1.414)
 Outcome2 <- c(N = 10, M = 11.000, SD = 2.211)
@@ -46,6 +47,7 @@ PairedSummary <- construct(Outcome1, Outcome2, class = "wsm")
 ```
 
 This code creates a correlation matrix.
+
 ```{r}
 Outcome1 <- c(1.000, .533)
 Outcome2 <- c(.533, 1.000)

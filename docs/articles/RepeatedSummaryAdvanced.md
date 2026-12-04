@@ -6,14 +6,14 @@ This page examines a single-factor within-subjects (repeated measures)
 design using summary statistics input, adding color and plausibility
 curves to plots of comparisons and contrasts.
 
-- [Data Management](#data-management)
+- [Preliminary Tasks](#preliminary-tasks)
 - [Analyses of the Means](#analyses-of-the-means)
 - [Analyses of a Comparison](#analyses-of-a-comparison)
 - [Analyses of a Mean Contrast](#analyses-of-a-mean-contrast)
 
 ------------------------------------------------------------------------
 
-### Data Management
+### Preliminary Tasks
 
 This code inputs the variable summaries and creates a summary table.
 
@@ -46,7 +46,7 @@ intervals for means plus their values.
 
 To enhance the plot to match other implementations of estimation
 statistics, it can have plausibility curves added, have colors modified,
-and have the values suppresed.
+and have the values suppressed.
 
 ``` r
 (RepeatedMoments) |> plotMeans(main = "Confidence Intervals and Plausibility Curves", values = FALSE, line = 9, col = "darkblue")
