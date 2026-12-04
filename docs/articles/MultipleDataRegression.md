@@ -1,5 +1,4 @@
-Multiple Data Regression
-================
+# [`EASI`](https://cwendorf.github.io/EASI)
 
 ## Multiple Data Regression
 
@@ -7,8 +6,7 @@ This page analyzes multiple regression models using raw data input.
 
 - [Preliminary Tasks](#preliminary-tasks)
 - [Analyses of the Overall Model](#analyses-of-the-overall-model)
-- [Analyses of the Regression
-  Coefficients](#analyses-of-the-regression-coefficients)
+- [Analyses of the Regression Coefficients](#analyses-of-the-regression-coefficients)
 
 ------------------------------------------------------------------------
 

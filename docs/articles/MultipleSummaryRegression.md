@@ -1,5 +1,4 @@
-Multiple Summary Regression
-================
+# [`EASI`](https://cwendorf.github.io/EASI)
 
 ## Multiple Summary Regression
 
@@ -8,8 +7,7 @@ input.
 
 - [Preliminary Tasks](#preliminary-tasks)
 - [Analyses of the Overall Model](#analyses-of-the-overall-model)
-- [Analyses of the Regression
-  Coefficients](#analyses-of-the-regression-coefficients)
+- [Analyses of the Regression Coefficients](#analyses-of-the-regression-coefficients)
 
 ------------------------------------------------------------------------
 
