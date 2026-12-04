@@ -30,12 +30,12 @@ Using raw data input:
 
 - [Independent Data Exploration](./IndependentDataExploration.md): Explores the data and its distributions.
 - [Independent Data Difference](./IndependentDataDifference.md): Examines the means and their difference.
-- [Independent Data Advanced](./IndependentDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
+- [Independent Data Advanced](./IndependentDataAdvanced.md): Extends comparison plots with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [Independent Summary Difference](./IndependentSummaryDifference.md): Examines the means and their difference.
-- [Independent Summary Advanced](./IndependentSummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
+- [Independent Summary Advanced](./IndependentSummaryAdvanced.md): Extends comparison plots with color and plausibility curves.
 
 ### Paired Samples Analyses
 
@@ -45,12 +45,12 @@ Using raw data input:
 
 - [Paired Data Exploration](./PairedDataExploration.md): Explores the data and its distributions.
 - [Paired Data Difference](./PairedDataDifference.md): Examines the means and their difference.
-- [Paired Data Advanced](./PairedDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
+- [Paired Data Advanced](./PairedDataAdvanced.md): Extends comparison plots with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [Paired Summary Difference](./PairedSummaryDifference.md): Examines the means and their difference.
-- [Paired Summary Advanced](./PairedSummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
+- [Paired Summary Advanced](./PairedSummaryAdvanced.md): Extends comparison plots with color and plausibility curves.
 
 ### OneWay (Between-Subjects) Analyses
 
@@ -60,13 +60,13 @@ Using raw data input:
 
 - [OneWay Data Traditional](./OneWayDataTraditional.md): Examines omnibus and pairwise analyses.
 - [OneWay Data Contrasts](./OneWayDataContrasts.md): Examines comparisons and contrasts.
-- [OneWay Data Advanced](./OneWayDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
+- [OneWay Data Advanced](./OneWayDataAdvanced.md): Extends comparison and contrast plots with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [OneWay Summary Traditional](./OneWaySummaryTraditional.md): Examines omnibus and pairwise analyses.
 - [OneWay Summary Contrasts](./OneWaySummaryContrasts.md): Examines comparisons and contrasts.
-- [OneWay Summary Advanced](./OneWaySummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
+- [OneWay Summary Advanced](./OneWaySummaryAdvanced.md): Extends comparison and contrast plots with color and plausibility curves.
 
 ### Repeated Measures (Within-Subjects) Analyses
 
@@ -76,13 +76,13 @@ Using raw data input:
 
 - [Repeated Data Traditional](./RepeatedDataTraditional.md): Examines omnibus and pairwise analyses.
 - [Repeated Data Contrasts](./RepeatedDataContrasts.md): Examines comparisons and contrasts.
-- [Repeated Data Advanced](./RepeatedDataAdvanced.md): Extends comparisons and contrasts with data, color, and plausibility curves.
+- [Repeated Data Advanced](./RepeatedDataAdvanced.md): Extends comparison and contrast plots with data, color, and plausibility curves.
 
 Using summary statistics input:
 
 - [Repeated Summary Traditional](./RepeatedSummaryTraditional.md): Examines omnibus and pairwise analyses.
 - [Repeated Summary Contrasts](./RepeatedSummaryContrasts.md): Examines comparisons and contrasts.
-- [Repeated Summary Advanced](./RepeatedSummaryAdvanced.md): Extends comparisons and contrasts with color and plausibility curves.
+- [Repeated Summary Advanced](./RepeatedSummaryAdvanced.md): Extends comparison and contrast plots with color and plausibility curves.
 
 ### Factorial (Between-Subjects) Analyses
 
