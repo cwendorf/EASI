@@ -1,4 +1,4 @@
-# [`EASI`](https://github.com/cwendorf/EASI/)
+# [`EASI`](https://github.com/cwendorf/EASI)
 
 ## Reference
 

@@ -1,4 +1,4 @@
-# [`EASI`](https://cwendorf.github.io/EASI)
+# [`EASI`](https://github.com/cwendorf/EASI)
 
 ## Paired Data Exploration
 

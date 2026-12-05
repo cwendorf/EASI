@@ -1,5 +1,10 @@
 # Estimation Approach to Statistical Inference
 
+## Upcoming Release
+
+- Add vignettes for independent groups and paired samples
+- Updated licensing and website
+
 ## EASI 6.240413
 
 - Rebuilt diffogram functions for pairwise and posthoc analyses
