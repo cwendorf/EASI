@@ -116,6 +116,11 @@
       ? location.hash.slice(2)
       : '';
     const routeHref = path => `${docsBase.href}#/${path}`;
+    const scrollToFragment = fragment => {
+      const id = decodeURIComponent(fragment.slice(1));
+      if (!id) return;
+      requestAnimationFrame(() => md.shadowRoot?.getElementById(id)?.scrollIntoView());
+    };
 
     const renderNavbar = () => {
       const [route] = getRoute().split('#', 1);
@@ -174,9 +179,8 @@
       const path = target.pathname.slice(docsBase.pathname.length);
       const route = `#/${path}${target.search}${target.hash}`;
       if (target.pathname === new URL(markdownBase.href).pathname) {
-        location.hash = route;
-        const id = decodeURIComponent(target.hash.slice(1));
-        if (id) md.shadowRoot.getElementById(id)?.scrollIntoView();
+        history.pushState(null, '', route);
+        scrollToFragment(target.hash);
       } else {
         location.hash = route;
       }
@@ -185,8 +189,7 @@
     md.addEventListener('zero-md-rendered', () => {
       const fragment = getRoute().split('#')[1];
       if (!fragment) return;
-      const id = decodeURIComponent(fragment);
-      md.shadowRoot.getElementById(id)?.scrollIntoView();
+      scrollToFragment(`#${fragment}`);
     });
 
     window.addEventListener('hashchange', load);
