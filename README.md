@@ -36,9 +36,8 @@ source("https://raw.githubusercontent.com/cwendorf/EASI/main/source-EASI.R")
 
 This package includes the following documentation:
 
-- [Introduction](./docs/README.md): A quick overview and summary of the package
-- [Reference](./docs/reference/README.md): Reference documentation of the functions of the package
-- [Articles](./docs/articles/README.md): Examples and applications of features of the package
+- [Reference](./docs/reference/README.md): Reference documentation of the functions of the package.
+- [Articles](./docs/articles/README.md): Examples and applications of features of the package.
 
 ### Citation
 

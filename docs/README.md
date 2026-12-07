@@ -12,21 +12,12 @@ Other functions extend the analysis capabilities by offering summaries and plots
 
 ![Enhanced Output](./articles/figures/CoverImageTwo.jpg)
 
-### Installation
+### Usage
 
-This package is not currently available on CRAN. It can be installed directly from GitHub:
+This package includes the following documentation:
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("cwendorf/EASI")
-library(EASI)
-```
-
-If you prefer not to install the package, you can load the current functions directly:
-
-``` r
-source("https://raw.githubusercontent.com/cwendorf/EASI/main/source-EASI.R")
-```
+- [Reference](./reference/README.md): Reference documentation of the functions of the package.
+- [Articles](./articles/README.md): Examples and applications of features of the package.
 
 ### Citation
 
