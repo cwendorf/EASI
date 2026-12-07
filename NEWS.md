@@ -2,8 +2,7 @@
 
 ## Upcoming Release
 
-- Add vignettes for independent groups and paired samples
-- Updated licensing and website
+- Add vignettes for independent groups, paired samples, and multiple regression
 
 ## EASI 6.240413
 
